@@ -1,0 +1,319 @@
+PS C:\Users\Hp\Downloads>  & 'C:\Users\Hp\AppData\Local\Microsoft\WindowsApps\python3.11.exe' 'c:\Users\Hp\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '57291' '--' 'c:\Users\Hp\Downloads\compare_final_code.py' 
+
+=== University ===
+  [QGIS] column mapping:
+      area         -> area_km2
+      count        -> university_count
+      density      -> university_density
+      per10k       -> university_per_10000_pop
+      buffer_cov   -> university_buffer_coverage_pct
+      nearest      -> nearest_university_m
+      network      -> network_university_m
+      covered_km2  -> None
+      population   -> None
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> University_count
+      density      -> University_density
+      per10k       -> University_per_10000_pop
+      buffer_cov   -> University_buffer_coverage_pct
+      nearest      -> nearest_University(m)
+      network      -> network_University(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count']
+  key columns: QGIS='district_name'  Python='name:en'  (mean relative diff = 0.0000%)
+  NOTE: QGIS 'name:en' does not match its rows; matched using 'district_name' instead.
+  matched districts: 22
+  skip 'covered_km2' (column missing in one table)
+                 MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area          0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+count         0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+density       0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+per10k        0.0142    0.0284  0.9900             0.9995     0.9992   0.9946     2.1582    6.6287
+buffer_cov    0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+nearest     229.3636  308.3701  0.8261             0.9825     0.9128   0.9115    12.4283   23.3745
+network     448.0000  619.3897  0.7762             0.9731     0.8945   0.8931    13.8414   27.6298
+  >>> University: Accuracy=91.77%  MeanR2=0.9418  LinCCC=0.9713  NRMSE=4.061%  MAPE=8.233%  (7 variables)
+
+=== School ===
+  [QGIS] column mapping:
+      area         -> area_km2
+      count        -> school_count
+      density      -> school_density
+      per10k       -> school_per_10000_pop
+      buffer_cov   -> school_buffer_coverage_pct
+      nearest      -> nearest_school_m
+      network      -> network_school_m
+      covered_km2  -> None
+      population   -> None
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> school_count
+      density      -> school_density
+      per10k       -> school_per_10000_pop
+      buffer_cov   -> school_buffer_coverage_pct
+      nearest      -> nearest_school(m)
+      network      -> network_school(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count']
+  key columns: QGIS='district_name'  Python='name:en'  (mean relative diff = 0.0000%)
+  NOTE: QGIS 'name:en' does not match its rows; matched using 'district_name' instead.
+  matched districts: 22
+  skip 'covered_km2' (column missing in one table)
+                 MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area          0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+count         0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+density       0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+per10k        0.0755    0.1229  0.9214             0.9952     0.9719   0.9566     6.3142    6.5514
+buffer_cov    0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+nearest     159.7773  197.0642  0.8190             0.9624     0.9080   0.9040    11.3759   96.0478
+network     266.8318  383.9326  0.7825             0.9548     0.8912   0.8850    11.6747  103.7428
+  >>> School: Accuracy=70.52%  MeanR2=0.9318  LinCCC=0.9637  NRMSE=4.195%  MAPE=29.477%  (7 variables)
+
+=== Fire station ===
+  [QGIS] column mapping:
+      area         -> Area_km2
+      count        -> fire_count
+      density      -> fire_density
+      per10k       -> fire_per_10000_pop
+      buffer_cov   -> Fire coverege
+      nearest      -> nearest_fire_m
+      network      -> network_fire_m
+      covered_km2  -> covered_km2
+      population   -> population
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> Fire_station_count
+      density      -> Fire_station_density
+      per10k       -> Fire_station_per_10000_pop
+      buffer_cov   -> Fire_station_buffer_coverage_pct
+      nearest      -> nearest_Fire_station(m)
+      network      -> network_Fire_station(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count', 'population']
+  key columns: QGIS='name:en'  Python='name:en'  (mean relative diff = 0.0007%)
+  matched districts: 22
+                  MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area           0.0221    0.0255  1.0000              1.000     1.0000   1.0000     0.0477    0.0771
+count          0.0000    0.0000  1.0000              1.000     1.0000   1.0000     0.0000    0.0000
+density        0.0003    0.0004  1.0000              1.000     1.0000   1.0000     0.0703    0.1915
+per10k         0.0002    0.0002  1.0000              1.000     1.0000   1.0000     0.1033    0.1622
+buffer_cov     0.1856    0.1916  0.9999              1.000     1.0000   0.9999     0.2675    0.3628
+nearest      288.0341  387.0040 -0.1838              0.957     0.6878   0.6108    32.3321   40.7187
+network      502.0010  916.6360 -3.7502              0.906     0.5035   0.3344    58.9072   38.8478
+covered_km2    0.0382    0.0427  0.9999              1.000     1.0000   1.0000     0.2290    0.2854
+  >>> Fire station: Accuracy=88.52%  MeanR2=0.1523  LinCCC=0.8493  NRMSE=13.104%  MAPE=11.480%  (7 variables)
+
+=== Hospital ===
+  [QGIS] column mapping:
+      area         -> district_area_km2
+      count        -> hospital_count
+      density      -> hospital_density
+      per10k       -> hospital_per_10000_pop
+      buffer_cov   -> hospital_buffer_coverage_pct
+      nearest      -> nearest_hospital(m)
+      network      -> network_hospital(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> hospital_count
+      density      -> hospital_density
+      per10k       -> hospital_per_10000_pop
+      buffer_cov   -> hospital_buffer_coverage_pct
+      nearest      -> nearest_hospital(m)
+      network      -> network_hospital(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count', 'population']
+  key columns: QGIS='name:en'  Python='name:en'  (mean relative diff = 0.0007%)
+  matched districts: 22
+                  MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area           0.0221    0.0255  1.0000             1.0000     1.0000   1.0000     0.0477    0.0771
+count          0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+density        0.0003    0.0004  1.0000             1.0000     1.0000   1.0000     0.0296    0.0771
+per10k         0.0000    0.0000  1.0000             1.0000     1.0000   1.0000     0.0000    0.0000
+buffer_cov     0.2494    0.2810  0.9997             1.0000     1.0000   0.9998     0.5530    1.2991
+nearest        0.3883    0.4595  1.0000             1.0000     1.0000   1.0000     0.0249    0.0370
+network      440.0387  551.4593  0.2707             0.9589     0.8248   0.7673    25.4580   34.7182
+covered_km2    0.0588    0.0677  0.9996             1.0000     1.0000   0.9998     0.6165    1.2163
+  >>> Hospital: Accuracy=94.83%  MeanR2=0.8958  LinCCC=0.9667  NRMSE=3.730%  MAPE=5.173%  (7 variables)
+
+=== Pharmacy ===
+  [QGIS] column mapping:
+      area         -> district_area_km2
+      count        -> pharmacy_count
+      density      -> pharmacy_density
+      per10k       -> pharmacy_per_10000_pop
+      buffer_cov   -> hospital_buffer_coverage_pct
+      nearest      -> nearest_pharmacy(m)
+      network      -> Network_pharmacy(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> pharmacy_count
+      density      -> pharmacy_density
+      per10k       -> pharmacy_per_10000_pop
+      buffer_cov   -> pharmacy_buffer_coverage_pct
+      nearest      -> nearest_pharmacy(m)
+      network      -> network_pharmacy(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count', 'population']
+  key columns: QGIS='name:en'  Python='name:en'  (mean relative diff = 0.0007%)
+  matched districts: 22
+                  MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area           0.0221    0.0255  1.0000             1.0000      1.000   1.0000     0.0477    0.0771
+count          0.0000    0.0000  1.0000             1.0000      1.000   1.0000     0.0000    0.0000
+density        0.0018    0.0022  1.0000             1.0000      1.000   1.0000     0.0411    0.0771
+per10k         0.0000    0.0000  1.0000             1.0000      1.000   1.0000     0.0000    0.0000
+buffer_cov     0.2397    0.2919  0.9998             1.0000      1.000   0.9999     0.3859    0.4215
+nearest        0.1941    0.2602  1.0000             1.0000      1.000   1.0000     0.0178    0.0369
+network      168.7794  268.5961  0.8127             0.9764      0.947   0.9254    11.5603   22.3785
+covered_km2    0.0676    0.0862  0.9999             1.0000      1.000   1.0000     0.2313    0.3757
+  >>> Pharmacy: Accuracy=96.72%  MeanR2=0.9732  LinCCC=0.9893  NRMSE=1.722%  MAPE=3.284%  (7 variables)
+
+=== Metro ===
+  [QGIS] column mapping:
+      area         -> Area
+      count        -> Metro_Count
+      density      -> metro_density
+      per10k       -> metro_per_10000_pop
+      buffer_cov   -> metro_buffer_coverage_percent
+      nearest      -> district_nearest_metro_line_HubDist
+      network      -> None
+      covered_km2  -> None
+      population   -> Population
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> Metro_count
+      density      -> Metro_density
+      per10k       -> Metro_per_10000_pop
+      buffer_cov   -> Metro_buffer_coverage_pct
+      nearest      -> nearest_Metro(m)
+      network      -> network_Metro(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count', 'population']
+  key columns: QGIS='name'  Python='name:en'  (mean relative diff = 0.0004%)   
+  NOTE: QGIS 'name:en' does not match its rows; matched using 'name' instead.  
+  matched districts: 22
+  skip 'network' (column missing in one table)
+  skip 'covered_km2' (column missing in one table)
+               MAE    RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area        0.0220  0.0255  1.0000                1.0        1.0   1.0000     0.0477    0.0767
+count       0.0000  0.0000  1.0000                1.0        1.0   1.0000     0.0000    0.0000
+density     0.0002  0.0003  1.0000                1.0        1.0   1.0000     0.0313    0.0766
+per10k      0.0000  0.0000  1.0000                1.0        1.0   1.0000     0.0000    0.0000
+buffer_cov  0.2465  0.2992  0.9996                1.0        1.0   0.9998     0.5460    1.3370
+nearest     0.5458  0.6521  1.0000                1.0        1.0   1.0000     0.0148    0.0382
+  >>> Metro: Accuracy=99.75%  MeanR2=0.9999  LinCCC=1.0000  NRMSE=0.107%  MAPE=0.255%  (6 variables)
+
+=== Police ===
+  [QGIS] column mapping:
+      area         -> Area(Km2)
+      count        -> Police_Count
+      density      -> police_density
+      per10k       -> police_per_10000_population
+      buffer_cov   -> police_buffer_coverage_percent
+      nearest      -> district_nearest_police_lines_HubDist
+      network      -> None
+      covered_km2  -> None
+      population   -> police_per_10000_population
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> Police_count
+      density      -> Police_density
+      per10k       -> Police_per_10000_pop
+      buffer_cov   -> Police_buffer_coverage_pct
+      nearest      -> nearest_Police(m)
+      network      -> network_Police(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count', 'population']
+  key columns: QGIS='name'  Python='name:en'  (mean relative diff = 40.7267%)  
+  !! WARNING: anchor columns do not agree; matching may be wrong.
+  NOTE: QGIS 'name:en' does not match its rows; matched using 'name' instead.  
+  matched districts: 22
+  skip 'network' (column missing in one table)
+  skip 'covered_km2' (column missing in one table)
+               MAE    RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area        0.0220  0.0255  1.0000                1.0        1.0   1.0000     0.0477    0.0767
+count       0.0000  0.0000  1.0000                1.0        1.0   1.0000     0.0000    0.0000
+density     0.0004  0.0005  1.0000                1.0        1.0   1.0000     0.0375    0.0767
+per10k      0.0000  0.0000  1.0000                1.0        1.0   1.0000     0.0000    0.0000
+buffer_cov  0.4518  0.4658  0.9993                1.0        1.0   0.9997     0.7812    0.7407
+nearest     0.3093  0.3593  1.0000                1.0        1.0   1.0000     0.0168    0.0415
+  >>> Police: Accuracy=99.84%  MeanR2=0.9999  LinCCC=0.9999  NRMSE=0.147%  MAPE=0.156%  (6 variables)
+
+=== Park ===
+  [QGIS] column mapping:
+      area         -> Area_km2
+      count        -> park_count
+      density      -> None
+      per10k       -> None
+      buffer_cov   -> park_buffer_coverage_pct
+      nearest      -> nearest_park_m
+      network      -> network_park_min
+      covered_km2  -> covered_km2
+      population   -> None
+  [Python] column mapping:
+      area         -> district_area_km2
+      count        -> Park_count
+      density      -> Park_density
+      per10k       -> Park_per_10000_pop
+      buffer_cov   -> Park_buffer_coverage_pct
+      nearest      -> nearest_Park(m)
+      network      -> network_Park(m)
+      covered_km2  -> covered_area_km2
+      population   -> population
+  anchors used: ['area', 'count']
+  key columns: QGIS='name:en'  Python='name:en'  (mean relative diff = 0.9158%)
+  matched districts: 22
+  skip 'per10k' (column missing in one table)
+                  MAE      RMSE      R2  Cosine_Similarity  Pearson_r  Lin_CCC  NRMSE_pct  MAPE_pct
+variable                                                                       
+
+area           0.0221    0.0255  1.0000             1.0000     1.0000   1.0000     0.0477    0.0771
+count          2.4545    3.0748  0.9997             1.0000     0.9999   0.9999     0.4288    1.4865
+density        0.1065    0.1401  0.9985             0.9999     0.9997   0.9992     1.0606    1.4316
+buffer_cov     0.0060    0.0149  0.9999             1.0000     1.0000   1.0000     0.2134    0.0064
+nearest       48.8416   62.5081  0.7521             0.9808     0.9513   0.8750    13.2789   28.9772
+network      336.6493  404.9705 -6.5245             0.8559     0.2833   0.1035    67.0769   49.0915
+covered_km2    0.0195    0.0224  1.0000             1.0000     1.0000   1.0000     0.0419    0.0711
+  >>> Park: Accuracy=86.49%  MeanR2=-0.2957  LinCCC=0.8296  NRMSE=13.684%  MAPE=13.512%  (6 variables)
+
+============================================================================== 
+==============================================================================
+       Layer  Accuracy (%)  Mean R²  Lin CCC  NRMSE (%)  MAPE (%)  Accuracy WAPE-based (%)
+  University       91.7667   0.9418   0.9713     4.0611    8.2333                  93.8065
+      School       70.5226   0.9318   0.9637     4.1950   29.4774                  90.9160
+Fire station       88.5200   0.1523   0.8493    13.1040   11.4800                  90.7814
+    Hospital       94.8273   0.8958   0.9667     3.7304    5.1727                  95.8819
+    Pharmacy       96.7156   0.9732   0.9893     1.7218    3.2844                  97.0265
+       Metro       99.7453   0.9999   1.0000     0.1066    0.2547                  99.7603
+      Police       99.8441   0.9999   0.9999     0.1472    0.1559                  99.8559
+        Park       86.4883  -0.2957   0.8296    13.6844   13.5117                  87.3967
+Overall Mean       91.0537   0.6999   0.9462     5.0938    8.9463                  94.4281
+
+Layers processed: 8 / 8
+Saved: C:\Users\Hp\Downloads\comparison_results.xlsx
+PS C:\Users\Hp\Downloads> 
