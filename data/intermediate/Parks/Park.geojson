@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "Park",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32639" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "node/3878467056", "leisure": "park", "name": "بوستان نهج البلاغه - فاز یک", "name:en": "Nahjol Balaqe Park - Phase 1" }, "geometry": { "type": "Point", "coordinates": [ 531015.657353799906559, 3957504.386020401958376 ] } },
+{ "type": "Feature", "properties": { "id": "node/4225617786", "leisure": "park", "name": "بوستان شهر بانو", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 534425.536764586227946, 3945597.232780783437192 ] } },
+{ "type": "Feature", "properties": { "id": "node/4506793298", "leisure": "park", "name": null, "name:en": "Abroshan" }, "geometry": { "type": "Point", "coordinates": [ 528631.373941945377737, 3953215.421378883998841 ] } },
+{ "type": "Feature", "properties": { "id": "node/5304953274", "leisure": "park", "name": "بوستان نهج البلاغه - فاز دو", "name:en": "Nahjol Balaqe Park - Phase 2" }, "geometry": { "type": "Point", "coordinates": [ 530900.821710602729581, 3955834.059995167888701 ] } },
+{ "type": "Feature", "properties": { "id": "node/5471294883", "leisure": "park", "name": "پارک درکه", "name:en": "Darakeh Park" }, "geometry": { "type": "Point", "coordinates": [ 534594.007755110389553, 3962652.209226011764258 ] } },
+{ "type": "Feature", "properties": { "id": "node/5583610688", "leisure": "park", "name": "هیومن پارک", "name:en": "Human Park" }, "geometry": { "type": "Point", "coordinates": [ 543979.136323681450449, 3963608.599974944721907 ] } },
+{ "type": "Feature", "properties": { "id": "node/6451850238", "leisure": "park", "name": "بوستان بنادر", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 537836.836429877206683, 3956684.027568282093853 ] } },
+{ "type": "Feature", "properties": { "id": "node/7712729679", "leisure": "park", "name": "بوستان مرضیه حدیدچی دباغ مخصوص بانوان", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 547267.487086962792091, 3958409.410036745015532 ] } },
+{ "type": "Feature", "properties": { "id": "node/9871826436", "leisure": "park", "name": "Kids snow park", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 532315.488018428208306, 3960564.362231303937733 ] } },
+{ "type": "Feature", "properties": { "id": "node/10029914542", "leisure": "park", "name": "بوستان البرز", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 545562.134534207521938, 3962764.881984812673181 ] } },
+{ "type": "Feature", "properties": { "id": "node/10621276835", "leisure": "park", "name": "بوستان فراهانی", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 528480.485671646543778, 3959171.734991723671556 ] } },
+{ "type": "Feature", "properties": { "id": "node/10977380871", "leisure": "park", "name": "بوستان شهید محرم ترک", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 538708.369194663013332, 3943274.254470787011087 ] } },
+{ "type": "Feature", "properties": { "id": "node/11830492910", "leisure": "park", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 522822.137894136249088, 3953748.321698331739753 ] } },
+{ "type": "Feature", "properties": { "id": "node/11834705282", "leisure": "park", "name": "بوستان ارغوان", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 537077.276726237731054, 3941048.693591434974223 ] } },
+{ "type": "Feature", "properties": { "id": "node/11942231897", "leisure": "park", "name": "بوستان کادانا", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 536983.031845478806645, 3944330.411389450542629 ] } },
+{ "type": "Feature", "properties": { "id": "node/12140164014", "leisure": "park", "name": "بوستان اوینا", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 540832.44984143297188, 3944655.681698733940721 ] } },
+{ "type": "Feature", "properties": { "id": "node/12865989762", "leisure": "park", "name": "لاله", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 534470.430184230441228, 3949980.233565901406109 ] } },
+{ "type": "Feature", "properties": { "id": "node/13564920001", "leisure": "park", "name": "بوستان", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 540783.043685229029506, 3948756.220508143305779 ] } },
+{ "type": "Feature", "properties": { "id": "node/13604794801", "leisure": "park", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 537845.993478660937399, 3956822.020289465319365 ] } },
+{ "type": "Feature", "properties": { "id": "node/14099253146", "leisure": "park", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 546734.19793591927737, 3955046.512521249707788 ] } }
+]
+}

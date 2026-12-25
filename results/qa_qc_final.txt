@@ -1,0 +1,460 @@
+
+============================================================
+QA/QC - Vector Data Quality Analysis
+============================================================
+
+
+############################################################
+# Folder: Boundry
+############################################################
+
+============================================================
+Layer: Boundry/Boundary.geojson
+============================================================
+Features: 2
+Columns: 12
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 2
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 2}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name:fa: 1 (50.0%)
+
+
+############################################################
+# Folder: Districts
+############################################################
+
+============================================================
+Layer: Districts/Point-Districts.geojson
+============================================================
+Features: 22
+Columns: 4
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 22
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 22}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 22 (100.0%)
+   - name:en: 22 (100.0%)
+
+============================================================
+Layer: Districts/Polygon-Disticts.geojson
+============================================================
+Features: 22
+Columns: 10
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 22
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 22}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+No missing values
+
+
+############################################################
+# Folder: GreenSpaces
+############################################################
+
+============================================================
+Layer: GreenSpaces/Grean space.geojson
+============================================================
+Features: 2632
+Columns: 7
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 2632
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 2631, 'MultiPolygon': 1}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 2556 (97.1%)
+   - name:en: 2597 (98.7%)
+   - name:fa: 2627 (99.8%)
+
+
+############################################################
+# Folder: Infrastructure
+############################################################
+
+============================================================
+Layer: Infrastructure/Farmacy.geojson
+============================================================
+Features: 1229
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 1229
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 1229}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 139 (11.3%)
+   - name:en: 1045 (85.0%)
+   - name:fa: 1216 (98.9%)
+
+============================================================
+Layer: Infrastructure/Fire-station.geojson
+============================================================
+Features: 114
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 114
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 114}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 9 (7.9%)
+   - name:en: 99 (86.8%)
+   - name:fa: 111 (97.4%)
+
+============================================================
+Layer: Infrastructure/Hospitals.geojson
+============================================================
+Features: 202
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 202
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 202}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 6 (3.0%)
+   - name:en: 88 (43.6%)
+   - name:fa: 193 (95.5%)
+
+============================================================
+Layer: Infrastructure/Police.geojson
+============================================================
+Features: 259
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 259
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 259}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 31 (12.0%)
+   - name:en: 227 (87.6%)
+   - name:fa: 253 (97.7%)
+
+
+############################################################
+# Folder: Metro
+############################################################
+
+============================================================
+Layer: Metro/Metro.geojson
+============================================================
+Features: 122
+Columns: 11
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 122
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 122}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+No missing values
+
+
+############################################################
+# Folder: Parks
+############################################################
+
+============================================================
+Layer: Parks/Park.geojson
+============================================================
+Features: 20
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 20
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 20}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 4 (20.0%)
+   - name:en: 15 (75.0%)
+
+
+############################################################
+# Folder: Rouds
+############################################################
+
+============================================================
+Layer: Rouds/tehran_roads.geojson
+============================================================
+Features: 119888
+Columns: 10
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 119888
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'MultiLineString': 119888}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 41745 (34.8%)
+
+
+############################################################
+# Folder: Schools
+############################################################
+
+============================================================
+Layer: Schools/Point-Schools.geojson
+============================================================
+Features: 738
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 738
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 738}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 20 (2.7%)
+   - name:en: 631 (85.5%)
+
+============================================================
+Layer: Schools/Polygon-Schools.geojson
+============================================================
+Features: 1370
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 1370
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 1370}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 345 (25.2%)
+   - name:en: 1255 (91.6%)
+
+
+############################################################
+# Folder: Universities
+############################################################
+
+============================================================
+Layer: Universities/Point-Universities.geojson
+============================================================
+Features: 81
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 81
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 81}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 7 (8.6%)
+   - name:en: 73 (90.1%)
+
+============================================================
+Layer: Universities/Polygon-Universities.geojson
+============================================================
+Features: 133
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 133
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'MultiPolygon': 133}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 10 (7.5%)
+   - name:en: 77 (57.9%)
+
+
+============================================================
+Analysis complete
+Report saved: ../results\qa_qc_summary.txt
+============================================================
+

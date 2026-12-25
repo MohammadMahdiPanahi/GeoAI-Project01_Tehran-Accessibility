@@ -1,0 +1,682 @@
+
+============================================================
+QA/QC - Vector Data Quality Analysis
+============================================================
+
+
+############################################################
+# Folder: Boundry
+############################################################
+
+============================================================
+Layer: Boundry/Boundary.geojson
+============================================================
+Features: 2
+Columns: 26
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 2
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 2}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - alt_name:en: 1 (50.0%)
+   - alt_name:vi: 1 (50.0%)
+   - capital: 1 (50.0%)
+   - capital_ISO3166-1: 1 (50.0%)
+   - description: 1 (50.0%)
+   - ele: 1 (50.0%)
+   - importance: 1 (50.0%)
+   - int_name: 1 (50.0%)
+   - is_capital: 1 (50.0%)
+   - is_in:country: 1 (50.0%)
+   - is_in:country_code: 1 (50.0%)
+   - name:fa: 1 (50.0%)
+   - population: 1 (50.0%)
+   - rank: 1 (50.0%)
+   - ref: 1 (50.0%)
+
+
+############################################################
+# Folder: Districts
+############################################################
+
+============================================================
+Layer: Districts/Point-Districts.geojson
+============================================================
+Features: 22
+Columns: 2
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 22
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 22}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+No missing values
+
+============================================================
+Layer: Districts/Polygon-Disticts.geojson
+============================================================
+Features: 22
+Columns: 11
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 22
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 22}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - website: 21 (95.5%)
+
+
+############################################################
+# Folder: GreenSpaces
+############################################################
+
+============================================================
+Layer: GreenSpaces/Grean space.geojson
+============================================================
+Features: 2632
+Columns: 43
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 2632
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 2631, 'MultiPolygon': 1}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - Perimeter: 2629 (99.9%)
+   - access: 2623 (99.7%)
+   - addr:city: 2630 (99.9%)
+   - addr:district: 2629 (99.9%)
+   - addr:housenumber: 2630 (99.9%)
+   - addr:neighbourhood: 2629 (99.9%)
+   - addr:street: 2627 (99.8%)
+   - alt_name: 2626 (99.8%)
+   - alt_name:en: 2631 (100.0%)
+   - barrier: 2630 (99.9%)
+   - contact:phone: 2631 (100.0%)
+   - contact:website: 2631 (100.0%)
+   - country: 2625 (99.7%)
+   - description: 2631 (100.0%)
+   - diplomatic: 2627 (99.8%)
+   - disused:leisure: 2631 (100.0%)
+   - embassy: 2627 (99.8%)
+   - fee: 2630 (99.9%)
+   - garden:style: 2631 (100.0%)
+   - garden:type: 2619 (99.5%)
+   - landuse: 1798 (68.3%)
+   - leaf_type: 2629 (99.9%)
+   - leisure: 831 (31.6%)
+   - loc_name: 2631 (100.0%)
+   - name: 2556 (97.1%)
+   - name:en: 2597 (98.7%)
+   - name:fa: 2627 (99.8%)
+   - office: 2627 (99.8%)
+   - old_name: 2628 (99.8%)
+   - operator: 2631 (100.0%)
+   - place: 2631 (100.0%)
+   - target: 2627 (99.8%)
+   - tourism: 2631 (100.0%)
+   - traffic_calming: 2631 (100.0%)
+   - type: 2628 (99.8%)
+   - website: 2631 (100.0%)
+   - wikidata: 2629 (99.9%)
+   - wikipedia: 2628 (99.8%)
+   - green_type: 1801 (68.4%)
+
+
+############################################################
+# Folder: Infrastructure
+############################################################
+
+============================================================
+Layer: Infrastructure/Farmacy.geojson
+============================================================
+Features: 1229
+Columns: 68
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 1229
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 1229}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:city: 1098 (89.3%)
+   - addr:country: 1226 (99.8%)
+   - addr:district: 1228 (99.9%)
+   - addr:full: 1228 (99.9%)
+   - addr:housenumber: 1186 (96.5%)
+   - addr:place: 1227 (99.8%)
+   - addr:postcode: 1212 (98.6%)
+   - addr:province: 1228 (99.9%)
+   - addr:street: 978 (79.6%)
+   - address: 1228 (99.9%)
+   - alt_name: 1224 (99.6%)
+   - alt_name:en: 1227 (99.8%)
+   - building: 1195 (97.2%)
+   - building:levels: 1227 (99.8%)
+   - check_date: 1196 (97.3%)
+   - colour: 1228 (99.9%)
+   - contact:instagram: 1226 (99.8%)
+   - contact:phone: 1227 (99.8%)
+   - delivery: 1228 (99.9%)
+   - description: 1225 (99.7%)
+   - dispensing: 1104 (89.8%)
+   - disused:amenity: 1228 (99.9%)
+   - drive_through: 1199 (97.6%)
+   - email: 1222 (99.4%)
+   - fax: 1228 (99.9%)
+   - fixme: 1228 (99.9%)
+   - full_name: 1228 (99.9%)
+   - healthcare: 183 (14.9%)
+   - healthcare:speciality: 1228 (99.9%)
+   - image: 1227 (99.8%)
+   - level: 1225 (99.7%)
+   - loc_name: 1228 (99.9%)
+   - mobile: 1223 (99.5%)
+   - name: 139 (11.3%)
+   - name:en: 1045 (85.0%)
+   - name:fa: 1216 (98.9%)
+   - nat_name: 1228 (99.9%)
+   - not:name: 1228 (99.9%)
+   - office: 1228 (99.9%)
+   - official_name: 1227 (99.8%)
+   - official_name:fa: 1228 (99.9%)
+   - old_name: 1221 (99.3%)
+   - opening_hours: 952 (77.5%)
+   - opening_hours:covid19: 1228 (99.9%)
+   - opening_hours:drive_through: 1228 (99.9%)
+   - operator: 1166 (94.9%)
+   - operator:type: 1228 (99.9%)
+   - payment:account_cards: 1228 (99.9%)
+   - payment:app: 1228 (99.9%)
+   - payment:cards: 1226 (99.8%)
+   - payment:cash: 1221 (99.3%)
+   - payment:coins: 1228 (99.9%)
+   - payment:credit_cards: 1225 (99.7%)
+   - payment:debit_cards: 1226 (99.8%)
+   - payment:shetab_cards: 1227 (99.8%)
+   - phone: 1051 (85.5%)
+   - power: 1228 (99.9%)
+   - public: 1223 (99.5%)
+   - shop: 1226 (99.8%)
+   - short_name: 1228 (99.9%)
+   - smoking: 1228 (99.9%)
+   - source: 1224 (99.6%)
+   - source:name: 1227 (99.8%)
+   - website: 1213 (98.7%)
+   - wheelchair: 1220 (99.3%)
+
+============================================================
+Layer: Infrastructure/Fire-station.geojson
+============================================================
+Features: 114
+Columns: 16
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 114
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 114}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:city: 105 (92.1%)
+   - addr:housenumber: 113 (99.1%)
+   - addr:street: 92 (80.7%)
+   - building: 74 (64.9%)
+   - check_date: 105 (92.1%)
+   - name: 9 (7.9%)
+   - name:en: 99 (86.8%)
+   - name:fa: 111 (97.4%)
+   - opening_hours: 110 (96.5%)
+   - operator: 112 (98.2%)
+   - phone: 111 (97.4%)
+   - ref: 111 (97.4%)
+   - website: 111 (97.4%)
+
+============================================================
+Layer: Infrastructure/Hospitals.geojson
+============================================================
+Features: 202
+Columns: 53
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 202
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 202}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - Perimeter: 201 (99.5%)
+   - addr:city: 143 (70.8%)
+   - addr:district: 201 (99.5%)
+   - addr:housenumber: 180 (89.1%)
+   - addr:postcode: 187 (92.6%)
+   - addr:street: 99 (49.0%)
+   - addr:zone: 201 (99.5%)
+   - alt_name: 192 (95.0%)
+   - alt_name:en: 200 (99.0%)
+   - barrier: 201 (99.5%)
+   - board_type: 201 (99.5%)
+   - building: 180 (89.1%)
+   - building:levels: 197 (97.5%)
+   - check_date: 188 (93.1%)
+   - comment: 190 (94.1%)
+   - construction: 201 (99.5%)
+   - contact:facebook: 200 (99.0%)
+   - contact:instagram: 199 (98.5%)
+   - contact:phone: 201 (99.5%)
+   - contact:website: 201 (99.5%)
+   - coronaquarantine: 188 (93.1%)
+   - description: 194 (96.0%)
+   - ele: 201 (99.5%)
+   - email: 194 (96.0%)
+   - emergency: 165 (81.7%)
+   - fax: 197 (97.5%)
+   - healthcare: 9 (4.5%)
+   - healthcare:speciality: 166 (82.2%)
+   - height: 194 (96.0%)
+   - image: 199 (98.5%)
+   - internet_access: 198 (98.0%)
+   - internet_access:fee: 201 (99.5%)
+   - level: 201 (99.5%)
+   - mobile: 197 (97.5%)
+   - name: 6 (3.0%)
+   - name:en: 88 (43.6%)
+   - name:fa: 193 (95.5%)
+   - official_name: 201 (99.5%)
+   - old_name: 198 (98.0%)
+   - opening_hours: 190 (94.1%)
+   - operator: 189 (93.6%)
+   - operator:type: 188 (93.1%)
+   - phone: 167 (82.7%)
+   - source: 198 (98.0%)
+   - start_date: 200 (99.0%)
+   - type: 197 (97.5%)
+   - website: 161 (79.7%)
+   - wheelchair: 194 (96.0%)
+   - wikidata: 184 (91.1%)
+   - wikipedia: 193 (95.5%)
+
+============================================================
+Layer: Infrastructure/Police.geojson
+============================================================
+Features: 259
+Columns: 31
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 259
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 259}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:city: 248 (95.8%)
+   - addr:housenumber: 257 (99.2%)
+   - addr:place: 258 (99.6%)
+   - addr:street: 219 (84.6%)
+   - alt_name: 257 (99.2%)
+   - are: 258 (99.6%)
+   - area: 258 (99.6%)
+   - building: 205 (79.2%)
+   - building:levels: 258 (99.6%)
+   - check_date: 248 (95.8%)
+   - contact:phone: 258 (99.6%)
+   - description: 257 (99.2%)
+   - emergency: 257 (99.2%)
+   - landuse: 258 (99.6%)
+   - layer: 258 (99.6%)
+   - name: 31 (12.0%)
+   - name:en: 227 (87.6%)
+   - name:fa: 253 (97.7%)
+   - nat_name: 258 (99.6%)
+   - opening_hours: 253 (97.7%)
+   - operator: 242 (93.4%)
+   - operator:wikidata: 249 (96.1%)
+   - operator:wikipedia: 258 (99.6%)
+   - phone: 256 (98.8%)
+   - police: 257 (99.2%)
+   - ref: 258 (99.6%)
+   - type: 258 (99.6%)
+   - wheelchair: 257 (99.2%)
+
+
+############################################################
+# Folder: Metro
+############################################################
+
+============================================================
+Layer: Metro/Metro.geojson
+============================================================
+Features: 122
+Columns: 36
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 122
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 122}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:city: 9 (7.4%)
+   - addr:street: 10 (8.2%)
+   - alt_name: 110 (90.2%)
+   - alt_name:ar: 121 (99.2%)
+   - alt_name:en: 110 (90.2%)
+   - alt_name:fa: 120 (98.4%)
+   - alt_name:hi: 121 (99.2%)
+   - alt_name:ml: 118 (96.7%)
+   - departures_board: 121 (99.2%)
+   - internet_access: 9 (7.4%)
+   - light_rail: 121 (99.2%)
+   - network: 2 (1.6%)
+   - network:wikidata: 2 (1.6%)
+   - not:name: 121 (99.2%)
+   - old_name: 117 (95.9%)
+   - old_name:ar: 120 (98.4%)
+   - old_name:en: 118 (96.7%)
+   - old_name:fa: 118 (96.7%)
+   - old_name:hi: 120 (98.4%)
+   - old_name:ml: 120 (98.4%)
+   - operator: 2 (1.6%)
+   - train: 120 (98.4%)
+   - website: 121 (99.2%)
+   - wheelchair: 108 (88.5%)
+   - wikipedia: 4 (3.3%)
+
+
+############################################################
+# Folder: Parks
+############################################################
+
+============================================================
+Layer: Parks/Park.geojson
+============================================================
+Features: 20
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 20
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 20}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:street: 17 (85.0%)
+   - name: 4 (20.0%)
+   - name:en: 15 (75.0%)
+
+
+############################################################
+# Folder: Rouds
+############################################################
+
+============================================================
+Layer: Rouds/tehran_roads.geojson
+============================================================
+Features: 119888
+Columns: 11
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 119888
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'MultiLineString': 119888}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 41745 (34.8%)
+   - ref: 108682 (90.7%)
+
+
+############################################################
+# Folder: Schools
+############################################################
+
+============================================================
+Layer: Schools/Point-Schools.geojson
+============================================================
+Features: 738
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 738
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 738}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 20 (2.7%)
+   - name:en: 631 (85.5%)
+
+============================================================
+Layer: Schools/Polygon-Schools.geojson
+============================================================
+Features: 1370
+Columns: 5
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 1370
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Polygon': 1370}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - name: 345 (25.2%)
+   - name:en: 1255 (91.6%)
+
+
+############################################################
+# Folder: Universities
+############################################################
+
+============================================================
+Layer: Universities/Point-Universities.geojson
+============================================================
+Features: 81
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 81
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'Point': 81}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:street: 72 (88.9%)
+   - name: 7 (8.6%)
+   - name:en: 73 (90.1%)
+
+============================================================
+Layer: Universities/Polygon-Universities.geojson
+============================================================
+Features: 133
+Columns: 6
+
+CRS:
+   - Value: EPSG:32639
+   - EPSG: 32639
+   - Geographic: False
+   - Projected: True
+
+Geometry:
+   - Total: 133
+   - Empty: 0
+   - Null: 0
+   - Invalid: 0
+   - Types: {'MultiPolygon': 133}
+
+Duplicates:
+   - Geometry duplicates: 0
+   - Full duplicates: 0
+
+Missing values:
+   - addr:street: 99 (74.4%)
+   - name: 10 (7.5%)
+   - name:en: 77 (57.9%)
+
+
+============================================================
+Analysis complete
+Report saved: ../results\qa_qc_summary.txt
+============================================================
+

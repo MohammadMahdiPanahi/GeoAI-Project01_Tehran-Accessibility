@@ -1,0 +1,126 @@
+QA/QC Report
+Generated: 2026-09-18 19:12:39.205793
+============================================================
+
+Layers analyzed: 15
+
+
+============================================================
+Layer: Boundry/Boundary.geojson
+Features: 2
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name:fa': 1}
+
+============================================================
+Layer: Districts/Point-Districts.geojson
+Features: 22
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 22, 'name:en': 22}
+
+============================================================
+Layer: Districts/Polygon-Disticts.geojson
+Features: 22
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {}
+
+============================================================
+Layer: GreenSpaces/Grean space.geojson
+Features: 2632
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 2556, 'name:en': 2597, 'name:fa': 2627}
+
+============================================================
+Layer: Infrastructure/Farmacy.geojson
+Features: 1229
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 139, 'name:en': 1045, 'name:fa': 1216}
+
+============================================================
+Layer: Infrastructure/Fire-station.geojson
+Features: 114
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 9, 'name:en': 99, 'name:fa': 111}
+
+============================================================
+Layer: Infrastructure/Hospitals.geojson
+Features: 202
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 6, 'name:en': 88, 'name:fa': 193}
+
+============================================================
+Layer: Infrastructure/Police.geojson
+Features: 259
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 31, 'name:en': 227, 'name:fa': 253}
+
+============================================================
+Layer: Metro/Metro.geojson
+Features: 122
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {}
+
+============================================================
+Layer: Parks/Park.geojson
+Features: 20
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 4, 'name:en': 15}
+
+============================================================
+Layer: Rouds/tehran_roads.geojson
+Features: 119888
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 41745}
+
+============================================================
+Layer: Schools/Point-Schools.geojson
+Features: 738
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 20, 'name:en': 631}
+
+============================================================
+Layer: Schools/Polygon-Schools.geojson
+Features: 1370
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 345, 'name:en': 1255}
+
+============================================================
+Layer: Universities/Point-Universities.geojson
+Features: 81
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 7, 'name:en': 73}
+
+============================================================
+Layer: Universities/Polygon-Universities.geojson
+Features: 133
+CRS EPSG: 32639
+Invalid geometries: 0
+Duplicate geometries: 0
+Missing values: {'name': 10, 'name:en': 77}

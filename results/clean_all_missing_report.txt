@@ -1,0 +1,93 @@
+CLEAN ALL MISSING VALUES REPORT
+============================================================
+
+File: Boundary.geojson
+  Features: 2
+  Columns: 26 -> 12
+  Kept: ['fid', 'id', 'admin_level', 'boundary', 'name', 'name:en', 'name:fa', 'place', 'type', 'wikidata', 'wikipedia']
+  Dropped: ['alt_name:en', 'alt_name:vi', 'capital', 'capital_ISO3166-1', 'description', 'ele', 'importance', 'int_name', 'is_capital', 'is_in:country', 'is_in:country_code', 'population', 'rank', 'ref']
+
+File: Point-Districts.geojson
+  Features: 22
+  Columns: 4 -> 4
+  Kept: ['id', 'name', 'name:en']
+  Dropped: []
+
+File: Polygon-Disticts.geojson
+  Features: 22
+  Columns: 11 -> 10
+  Kept: ['id', 'admin_level', 'boundary', 'name', 'name:en', 'place', 'type', 'wikidata', 'wikipedia']
+  Dropped: ['website']
+
+File: Grean space.geojson
+  Features: 2632
+  Columns: 43 -> 7
+  Kept: ['id', 'name', 'name:en', 'name:fa', 'layer', 'path']
+  Dropped: ['Perimeter', 'access', 'addr:city', 'addr:district', 'addr:housenumber', 'addr:neighbourhood', 'addr:street', 'alt_name', 'alt_name:en', 'barrier', 'contact:phone', 'contact:website', 'country', 'description', 'diplomatic', 'disused:leisure', 'embassy', 'fee', 'garden:style', 'garden:type', 'landuse', 'leaf_type', 'leisure', 'loc_name', 'office', 'old_name', 'operator', 'place', 'target', 'tourism', 'traffic_calming', 'type', 'website', 'wikidata', 'wikipedia', 'green_type']
+
+File: Farmacy.geojson
+  Features: 1229
+  Columns: 68 -> 6
+  Kept: ['id', 'amenity', 'name', 'name:en', 'name:fa']
+  Dropped: ['addr:city', 'addr:country', 'addr:district', 'addr:full', 'addr:housenumber', 'addr:place', 'addr:postcode', 'addr:province', 'addr:street', 'address', 'alt_name', 'alt_name:en', 'building', 'building:levels', 'check_date', 'colour', 'contact:instagram', 'contact:phone', 'delivery', 'description', 'dispensing', 'disused:amenity', 'drive_through', 'email', 'fax', 'fixme', 'full_name', 'healthcare', 'healthcare:speciality', 'image', 'level', 'loc_name', 'mobile', 'nat_name', 'not:name', 'office', 'official_name', 'official_name:fa', 'old_name', 'opening_hours', 'opening_hours:covid19', 'opening_hours:drive_through', 'operator', 'operator:type', 'payment:account_cards', 'payment:app', 'payment:cards', 'payment:cash', 'payment:coins', 'payment:credit_cards', 'payment:debit_cards', 'payment:shetab_cards', 'phone', 'power', 'public', 'shop', 'short_name', 'smoking', 'source', 'source:name', 'website', 'wheelchair']
+
+File: Fire-station.geojson
+  Features: 114
+  Columns: 16 -> 6
+  Kept: ['id', 'amenity', 'name', 'name:en', 'name:fa']
+  Dropped: ['addr:city', 'addr:housenumber', 'addr:street', 'building', 'check_date', 'opening_hours', 'operator', 'phone', 'ref', 'website']
+
+File: Hospitals.geojson
+  Features: 202
+  Columns: 53 -> 6
+  Kept: ['id', 'amenity', 'name', 'name:en', 'name:fa']
+  Dropped: ['Perimeter', 'addr:city', 'addr:district', 'addr:housenumber', 'addr:postcode', 'addr:street', 'addr:zone', 'alt_name', 'alt_name:en', 'barrier', 'board_type', 'building', 'building:levels', 'check_date', 'comment', 'construction', 'contact:facebook', 'contact:instagram', 'contact:phone', 'contact:website', 'coronaquarantine', 'description', 'ele', 'email', 'emergency', 'fax', 'healthcare', 'healthcare:speciality', 'height', 'image', 'internet_access', 'internet_access:fee', 'level', 'mobile', 'official_name', 'old_name', 'opening_hours', 'operator', 'operator:type', 'phone', 'source', 'start_date', 'type', 'website', 'wheelchair', 'wikidata', 'wikipedia']
+
+File: Police.geojson
+  Features: 259
+  Columns: 31 -> 6
+  Kept: ['id', 'amenity', 'name', 'name:en', 'name:fa']
+  Dropped: ['addr:city', 'addr:housenumber', 'addr:place', 'addr:street', 'alt_name', 'are', 'area', 'building', 'building:levels', 'check_date', 'contact:phone', 'description', 'emergency', 'landuse', 'layer', 'nat_name', 'opening_hours', 'operator', 'operator:wikidata', 'operator:wikipedia', 'phone', 'police', 'ref', 'type', 'wheelchair']
+
+File: Metro.geojson
+  Features: 122
+  Columns: 36 -> 11
+  Kept: ['fid', 'id', 'name', 'name:en', 'name:fa', 'public_transport', 'railway', 'station', 'subway', 'wikidata']
+  Dropped: ['addr:city', 'addr:street', 'alt_name', 'alt_name:ar', 'alt_name:en', 'alt_name:fa', 'alt_name:hi', 'alt_name:ml', 'departures_board', 'internet_access', 'light_rail', 'network', 'network:wikidata', 'not:name', 'old_name', 'old_name:ar', 'old_name:en', 'old_name:fa', 'old_name:hi', 'old_name:ml', 'operator', 'train', 'website', 'wheelchair', 'wikipedia']
+
+File: Park.geojson
+  Features: 20
+  Columns: 6 -> 5
+  Kept: ['id', 'leisure', 'name', 'name:en']
+  Dropped: ['addr:street']
+
+File: tehran_roads.geojson
+  Features: 119888
+  Columns: 11 -> 10
+  Kept: ['osm_id', 'code', 'fclass', 'name', 'oneway', 'maxspeed', 'layer', 'bridge', 'tunnel']
+  Dropped: ['ref']
+
+File: Point-Schools.geojson
+  Features: 738
+  Columns: 5 -> 5
+  Kept: ['id', 'amenity', 'name', 'name:en']
+  Dropped: []
+
+File: Polygon-Schools.geojson
+  Features: 1370
+  Columns: 5 -> 5
+  Kept: ['id', 'amenity', 'name', 'name:en']
+  Dropped: []
+
+File: Point-Universities.geojson
+  Features: 81
+  Columns: 6 -> 5
+  Kept: ['id', 'amenity', 'name', 'name:en']
+  Dropped: ['addr:street']
+
+File: Polygon-Universities.geojson
+  Features: 133
+  Columns: 6 -> 5
+  Kept: ['id', 'amenity', 'name', 'name:en']
+  Dropped: ['addr:street']
+

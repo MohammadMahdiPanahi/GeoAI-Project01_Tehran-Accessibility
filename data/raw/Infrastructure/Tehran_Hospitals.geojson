@@ -1,0 +1,4472 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-09-04T20:16:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/9515947",
+        "addr:city": "تهران",
+        "addr:street": "بزرگراه بسیج",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بعثت نهاجا",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4974637,
+          35.6803239
+        ]
+      },
+      "id": "relation/9515947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/10616842",
+        "addr:street": "کمالی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان لقمان حکیم",
+        "name:en": "Loghman Hakim Hospital",
+        "name:fa": "بیمارستان لقمان حکیم",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3881479,
+          35.6800575
+        ]
+      },
+      "id": "relation/10616842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/11047656",
+        "addr:city": "تهران",
+        "addr:street": "فرهنگ حسینی",
+        "alt_name:en": "Firouzgar Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان فیروزگر",
+        "name:en": "Firoozgar Hospital",
+        "name:fa": "بیمارستان طالقانی کودک",
+        "type": "multipolygon",
+        "website": "https://firoozgar.iums.ac.ir/",
+        "wikidata": "Q30265263",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4099419,
+          35.7094064
+        ]
+      },
+      "id": "relation/11047656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/18778406",
+        "addr:city": "تهران",
+        "addr:street": "جمهوری اسلامی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان نجمیه",
+        "name:en": "Najmiye hospital",
+        "type": "multipolygon",
+        "wikidata": "Q5940005",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4109001,
+          35.6943862
+        ]
+      },
+      "id": "relation/18778406"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/32278598",
+        "addr:street": "بلوار اباذر",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان پیامبران",
+        "name:en": "Payambaran Hospital",
+        "phone": "+9821 4407 9131",
+        "website": "http://payambaranhospital.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3279572,
+          35.7346403
+        ]
+      },
+      "id": "way/32278598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/36335591",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان میلاد",
+        "name:en": "Milad Hospital",
+        "wikidata": "Q6850378",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3809674,
+          35.7453181
+        ]
+      },
+      "id": "way/36335591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/36337248",
+        "addr:street": "پاسداران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان فوق تخصصی گلستان نداجا",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4723018,
+          35.7724511
+        ]
+      },
+      "id": "way/36337248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/51767068",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان امام حسین(ع)",
+        "name:en": "Imam Hussein Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4520742,
+          35.7062453
+        ]
+      },
+      "id": "way/51767068"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/152494706",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان لاله",
+        "name:en": "Laleh Hospital",
+        "website": "https://www.laleh-hospital.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3603788,
+          35.7524979
+        ]
+      },
+      "id": "way/152494706"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/153259297",
+        "addr:city": "تهران",
+        "addr:street": "رشید یاسمی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان خاتم الانبیاء",
+        "name:en": "Khatamal Anbia Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4079038,
+          35.7702944
+        ]
+      },
+      "id": "way/153259297"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/153259304",
+        "addr:city": "تهران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ولیعصر(عج)فراجا",
+        "name:en": "Valiasre Naja Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4095935,
+          35.7680023
+        ]
+      },
+      "id": "way/153259304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/181089921",
+        "addr:street": "محک",
+        "amenity": "hospital",
+        "email": "info@mahak-charity.org",
+        "healthcare": "hospital",
+        "name": "بیمارستان فوق تخصصی محک",
+        "name:en": "Mahak",
+        "opening_hours": "24/7",
+        "phone": "+982123540",
+        "website": "https://mahak-charity.org/",
+        "wikidata": "Q6732851",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5044531,
+          35.8113108
+        ]
+      },
+      "id": "way/181089921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/182086531",
+        "addr:street": "شیروانی",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان بانک ملی ایران",
+        "name:en": "Bank Melli Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4177722,
+          35.6931936
+        ]
+      },
+      "id": "way/182086531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/191445129",
+        "addr:city": "تهران",
+        "addr:street": "باقرخان شرقی",
+        "alt_name": "بیمارستان امام خمینی",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "مجتمع بیمارستانی امام خمینی",
+        "name:en": "Emam Khomeini Hospital",
+        "old_name": "بیمارستان پهلوی",
+        "wikidata": "Q6003087",
+        "wikipedia": "fa:مجتمع بیمارستانی امام خمینی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3806939,
+          35.707827
+        ]
+      },
+      "id": "way/191445129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/206925884",
+        "addr:street": "بزرگراه صیاد شیرازی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهید چمران",
+        "name:en": "Chamran Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4874304,
+          35.7939154
+        ]
+      },
+      "id": "way/206925884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208079791",
+        "addr:street": "عروجی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان فیروزآبادی",
+        "name:en": "Firuz Abadi Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4360547,
+          35.5945766
+        ]
+      },
+      "id": "way/208079791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220143843",
+        "addr:street": "بلوار سعادت آباد",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهید مدرس",
+        "name:en": "Modarres Hospital",
+        "wikipedia": "fa:بیمارستان مدرس",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3721211,
+          35.7877459
+        ]
+      },
+      "id": "way/220143843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220510595",
+        "addr:street": "بلوار ایران زمین",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بهمن",
+        "name:en": "Bahman Hospital",
+        "name:ru": "Больница «Бахман»",
+        "name:sv": "Bahman Sjukhus",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3806005,
+          35.7656884
+        ]
+      },
+      "id": "way/220510595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220510597",
+        "addr:street": "سرو شرقی",
+        "amenity": "hospital",
+        "building:levels": "5",
+        "contact:phone": "+982122097151",
+        "contact:website": "http://www.parsianhospital.ir/",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "height": "15",
+        "name": "بیمارستان پارسیان",
+        "name:en": "Parsian Hospital",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3826901,
+          35.7840715
+        ]
+      },
+      "id": "way/220510597"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/222758841",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بوعلی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4562715,
+          35.7024963
+        ]
+      },
+      "id": "way/222758841"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/282683307",
+        "addr:city": "تهران",
+        "addr:postcode": "1467773661",
+        "addr:street": "بلوار فرحزادی",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان آتیه",
+        "name:en": "Atiyeh Hospital",
+        "opening_hours": "24/7",
+        "phone": "+98 21 82721",
+        "website": "https://atiehhospital.ir/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3615492,
+          35.7653354
+        ]
+      },
+      "id": "way/282683307"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/283556189",
+        "addr:street": "دکتر علی شریعتی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان و زایشگاه پاسارگاد",
+        "name:en": "Pasargad Maternity Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4327289,
+          35.7058594
+        ]
+      },
+      "id": "way/283556189"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/285733955",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان جرجانی",
+        "name:en": "Jorjani Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4550478,
+          35.7049894
+        ]
+      },
+      "id": "way/285733955"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/297218293",
+        "addr:city": "تهران",
+        "addr:street": "شکوری غربی",
+        "amenity": "hospital",
+        "building:levels": "4",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology",
+        "height": "30",
+        "name": "بیمارستان فوق تخصصی صارم",
+        "name:en": "Sarem Hospital",
+        "name:fa": "بیمارستان فوق تخصصی صارم",
+        "phone": "+98214702",
+        "website": "https://saremhospital.org/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3111965,
+          35.7146294
+        ]
+      },
+      "id": "way/297218293"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/299952356",
+        "addr:street": "میدان تجریش",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهدای تجریش",
+        "name:en": "Shohadaye Tajrish Hospital",
+        "name:tr": "Şüheda-i Tecriş Hastanesi",
+        "opening_hours": "24/7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4325622,
+          35.8064194
+        ]
+      },
+      "id": "way/299952356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/308252513",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ۵۰۲ ارتش",
+        "name:en": "Army 502 Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4288781,
+          35.708079
+        ]
+      },
+      "id": "way/308252513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312296275",
+        "addr:city": "شهر تهران",
+        "addr:street": "کارگر جنوبی",
+        "amenity": "hospital",
+        "description": "تخصصی اعصاب و روان",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "بیمارستان روزبه (تخصصی اعصاب و روان)",
+        "wikidata": "Q5944397",
+        "wikipedia": "fa:بیمارستان روزبه",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3929215,
+          35.6791686
+        ]
+      },
+      "id": "way/312296275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/312297867",
+        "amenity": "hospital",
+        "check_date": "2025-02-24",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dermatology",
+        "name": "بیمارستان رازی تخصصی پوست",
+        "name:en": "Razi skin hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4088419,
+          35.6716355
+        ]
+      },
+      "id": "way/312297867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/314038630",
+        "addr:street": "احمد اعتمادزاده",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان امام رضا / ۵۰۱ ارتش",
+        "name:en": "Emam Reza Hospital, 501 Army",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.382791,
+          35.7172365
+        ]
+      },
+      "id": "way/314038630"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/333246022",
+        "addr:street": "یخچال",
+        "amenity": "hospital",
+        "check_date": "2025-08-15",
+        "healthcare": "hospital",
+        "name": "بیمارستان هدایت",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4491807,
+          35.7714029
+        ]
+      },
+      "id": "way/333246022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340121360",
+        "addr:street": "پل سیدخندان",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان رسالت",
+        "name:en": "Resalat Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4490368,
+          35.7422659
+        ]
+      },
+      "id": "way/340121360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/377744412",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان الغدیر",
+        "name:en": "Alghadir Hospital",
+        "phone": "+982177229900",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5001628,
+          35.7463113
+        ]
+      },
+      "id": "way/377744412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/382472849",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "مرکز فوق تخصصی آموزشی،درمانی جراحی ترمیمی و پلاستیک حضرت فاطمه(س)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4084044,
+          35.730662
+        ]
+      },
+      "id": "way/382472849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/384866904",
+        "addr:street": "نور افشار سوم",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "بیمارستان موقوفه نور افشار",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4733428,
+          35.8197684
+        ]
+      },
+      "id": "way/384866904"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/409957193",
+        "amenity": "hospital",
+        "building:levels": "6",
+        "healthcare": "hospital",
+        "name": "بیمارستان بهارلو",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3937471,
+          35.6608246
+        ]
+      },
+      "id": "way/409957193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422783953",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مرکز پزشکی شهید شوریده",
+        "website": "htttp://www.shoorideh.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3986154,
+          35.6909455
+        ]
+      },
+      "id": "way/422783953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422800241",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان خانواده ارتش",
+        "name:en": "Army Family Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4423017,
+          35.7135108
+        ]
+      },
+      "id": "way/422800241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/425274356",
+        "addr:city": "Tehran",
+        "addr:street": "ولی عصر",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان هاجر",
+        "name:en": "Hajar Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4123537,
+          35.7274477
+        ]
+      },
+      "id": "way/425274356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/427172916",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان آیت ا...طالقانی(ره)",
+        "name:en": "Taleqani Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.401838,
+          35.7995451
+        ]
+      },
+      "id": "way/427172916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/431816200",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان دی",
+        "name:en": "Dey General Hospital",
+        "phone": "+982188797111",
+        "website": "https://www.daygeneralhospital.ir/en",
+        "wikidata": "Q30254313",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4110467,
+          35.7478942
+        ]
+      },
+      "id": "way/431816200"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/431820445",
+        "amenity": "hospital",
+        "check_date": "2025-01-21",
+        "healthcare": "hospital",
+        "name": "بیمارستان هاشمی نژاد",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4108193,
+          35.7609777
+        ]
+      },
+      "id": "way/431820445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/432977277",
+        "addr:city": "تهران",
+        "addr:housenumber": "9",
+        "addr:postcode": "14159-44911",
+        "addr:street": "ایتالیا",
+        "alt_name": "بیمارستان مصطفی خمینی",
+        "amenity": "hospital",
+        "building": "hospital",
+        "description": "بیمارستان مصطفی خمینی",
+        "email": "info@mkht.ir",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "physiotherapy;orthopaedics",
+        "name": "بیمارستان مصطفی خمینی",
+        "name:en": "Mostafa Khomeyni Hospital",
+        "operator:type": "business",
+        "phone": "+98 21 88966130",
+        "source": "local knowledge;gps;survey",
+        "start_date": "2021-07-01",
+        "website": "http://mkht.ir/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4010129,
+          35.7079686
+        ]
+      },
+      "id": "way/432977277"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/432977348",
+        "addr:street": "خیابان وصال شیرازی",
+        "amenity": "hospital",
+        "building": "hospital",
+        "email": "info@aryahosp.com",
+        "healthcare": "hospital",
+        "name": "بیمارستان آریا",
+        "name:en": "Aria Hospital",
+        "phone": "+982188967181",
+        "website": "https://www.aryahosp.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.397701,
+          35.7085947
+        ]
+      },
+      "id": "way/432977348"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/435914097",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "بیمارستان قلب شهید رجایی",
+        "name:en": "Rajayi Heart Hospital",
+        "old_name": "بیمارستان ملکه مادر",
+        "opening_hours": "24/7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4105541,
+          35.7742873
+        ]
+      },
+      "id": "way/435914097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/435941166",
+        "addr:city": "تهران",
+        "addr:street": "هلال احمر",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics;child_psychiatry",
+        "name": "بیمارستان کودکان شهید محمدحسین فهمیده",
+        "name:en": "Children's Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3825582,
+          35.6685589
+        ]
+      },
+      "id": "way/435941166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/438109075",
+        "addr:city": "تهران",
+        "alt_name": "بیمارستان امین صادقیه",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان پارسا",
+        "name:en": "Amin Sadeqiye Hospital",
+        "name:fa": "پارسا",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3986783,
+          35.6650744
+        ]
+      },
+      "id": "way/438109075"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/438110250",
+        "addr:street": "رضا شیرمحمدی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان امیرالمؤمنین",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3939898,
+          35.6425317
+        ]
+      },
+      "id": "way/438110250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/438115010",
+        "addr:street": "بهمنیار",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مفرح",
+        "name:en": "Mofarah Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3969711,
+          35.6337361
+        ]
+      },
+      "id": "way/438115010"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/438148006",
+        "addr:street": "جلال آل احمد",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان دکتر شریعتی",
+        "name:en": "Shariati Hospital",
+        "wikidata": "Q30280578",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3865476,
+          35.7213785
+        ]
+      },
+      "id": "way/438148006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/438520347",
+        "addr:street": "نیایش",
+        "amenity": "hospital",
+        "check_date": "2025-01-04",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان رسول اکرم",
+        "name:ar": "مستشفى الرسول الاكرم ع",
+        "name:en": "Rasule Akram Hospital",
+        "website": "https://hrmc.iums.ac.ir/",
+        "wikidata": "Q41795504",
+        "wikipedia": "fa:بیمارستان رسول اکرم",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3704227,
+          35.7193411
+        ]
+      },
+      "id": "way/438520347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439260511",
+        "addr:street": "آذربایجان",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهریار",
+        "name:en": "Shahriyar Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3666265,
+          35.6991291
+        ]
+      },
+      "id": "way/439260511"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439260578",
+        "amenity": "hospital",
+        "check_date": "2025-02-10",
+        "healthcare": "hospital",
+        "name": "بیمارستان آزادی",
+        "name:en": "Azadi Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3569257,
+          35.6970847
+        ]
+      },
+      "id": "way/439260578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439260579",
+        "amenity": "hospital",
+        "check_date": "2025-02-10",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "بیمارستان روانپزشکی میمنت",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3569136,
+          35.6962286
+        ]
+      },
+      "id": "way/439260579"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439260999",
+        "addr:housenumber": "562",
+        "addr:street": "کارون",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بابک",
+        "name:en": "Babak Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3663899,
+          35.6954452
+        ]
+      },
+      "id": "way/439260999"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439777991",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهید لبافی نژاد",
+        "name:en": "Labafi Nezhad Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4627198,
+          35.7674696
+        ]
+      },
+      "id": "way/439777991"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/440544718",
+        "addr:street": "چهارراه گلوبندک",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان سیدالشهدا",
+        "name:en": "seyedolshohada hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4165139,
+          35.6774517
+        ]
+      },
+      "id": "way/440544718"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/442088883",
+        "addr:street": "خیابان ابوذر",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان و درمانگاه فوق تخصصی مرکز درمانی ضیائیان",
+        "name:en": "Ziyaiyan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3591213,
+          35.6574952
+        ]
+      },
+      "id": "way/442088883"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/444405500",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان کودکان حضرت علی اصغر",
+        "name:en": "Aliasqar Children Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4259921,
+          35.7673914
+        ]
+      },
+      "id": "way/444405500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/444405696",
+        "addr:housenumber": "۹۶",
+        "addr:postcode": "1968653111",
+        "addr:street": "اسفندیار",
+        "alt_name:en": "Noor Ophthalmology Hospital",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "height": "60",
+        "name": "بیمارستان چشم پزشکی نور",
+        "name:en": "Noor Eye Hospital",
+        "website": "https://hospital.noorvision.com/en/default.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4127063,
+          35.7712543
+        ]
+      },
+      "id": "way/444405696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/447399359",
+        "addr:city": "تهران",
+        "addr:street": "بلوار خلیج فارس",
+        "alt_name": "بیمارستان شماره ۲ تامین اجتماعی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان فیاض بخش",
+        "name:en": "Fayyaz Bakhsh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2616748,
+          35.675746
+        ]
+      },
+      "id": "way/447399359"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/447485977",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان روانپزشکی رازی",
+        "name:en": "Razi Educational and Therapeutic Psychiatric Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.481451,
+          35.5868051
+        ]
+      },
+      "id": "way/447485977"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/448993105",
+        "addr:postcode": "1740003114",
+        "amenity": "hospital",
+        "beds": "261",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "heritage": "2",
+        "historic": "yes",
+        "name": "بیمارستان شهید دکتر لواسانی",
+        "name:en": "Shahid Dr. Lavasani Hospital",
+        "operator": "سازمان تامین اجتماعی",
+        "phone": "+98 21 77311011",
+        "website": "http://lavasani.tamin.ir",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6040375,
+          35.7191501
+        ]
+      },
+      "id": "way/448993105"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/449313930",
+        "addr:city": "تهران",
+        "addr:street": "حسن عضدی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ۱۵ خرداد",
+        "name:en": "15 Khordad Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4131792,
+          35.7126656
+        ]
+      },
+      "id": "way/449313930"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452030270",
+        "addr:street": "بلوار قدس دولت آباد",
+        "alt_name": "درمانگاه دارالتوحید",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "height": "25",
+        "name": "بیمارستان خیریه حضرت صدیقه زهرا",
+        "name:en": "sediqhe zahra clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4567197,
+          35.623608
+        ]
+      },
+      "id": "way/452030270"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452627457",
+        "addr:city": "شهر ری",
+        "addr:street": "شهید رجایی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهدای هفتم تیر",
+        "phone": "۵۵۲۲۸۵۸۰",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4186519,
+          35.5925265
+        ]
+      },
+      "id": "way/452627457"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452833172",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بیماری‌های خاص شرق تهران",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5085426,
+          35.6282206
+        ]
+      },
+      "id": "way/452833172"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452969726",
+        "addr:city": "تهران",
+        "addr:street": "به آفرین",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان صدر (به آفرین)",
+        "name:en": "Sadr (Behafarin) Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4106807,
+          35.7086405
+        ]
+      },
+      "id": "way/452969726"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452970958",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان اختر",
+        "name:en": "Akhtar Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4316958,
+          35.7891355
+        ]
+      },
+      "id": "way/452970958"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452972608",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان مسیح دانشوری",
+        "name:en": "Masih Daneshvari",
+        "opening_hours": "24/7",
+        "website": "http://nritld.sbmu.ac.ir/",
+        "wikidata": "Q50035509",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4967107,
+          35.8158337
+        ]
+      },
+      "id": "way/452972608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452973827",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهید باهنر",
+        "name:en": "Bahonar Hospital",
+        "opening_hours": "24/7",
+        "website": "http://www.bahonarhospital.ir/Default.aspx",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4646999,
+          35.8133191
+        ]
+      },
+      "id": "way/452973827"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452975379",
+        "addr:street": "دکتر علی شریعتی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ایرانمهر",
+        "name:en": "Iran mehr",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4423042,
+          35.7677108
+        ]
+      },
+      "id": "way/452975379"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452975380",
+        "addr:city": "Tehran",
+        "addr:street": "دکتر علی شریعتی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان کیان",
+        "name:en": "Kian Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4414233,
+          35.7673299
+        ]
+      },
+      "id": "way/452975380"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452980068",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان تهرانپارس",
+        "name:en": "Tehranpars Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5330903,
+          35.742468
+        ]
+      },
+      "id": "way/452980068"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452982367",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "بیمارستان جامع بانوان آرش",
+        "name:en": "Jame Banovan Arash",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5208423,
+          35.7334606
+        ]
+      },
+      "id": "way/452982367"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452982542",
+        "addr:street": "بزرگراه سلیمانی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان قمر بنی هاشم",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4558465,
+          35.7415352
+        ]
+      },
+      "id": "way/452982542"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452994156",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان آراد",
+        "wikidata": "Q4783607",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4298852,
+          35.705421
+        ]
+      },
+      "id": "way/452994156"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452995720",
+        "addr:street": "جواد کارگر",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ایرانشهر",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4330885,
+          35.7090887
+        ]
+      },
+      "id": "way/452995720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452996032",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان پاستور نو",
+        "phone": "http://pastornohospital.com/",
+        "website": "http://pastornohospital.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.417352,
+          35.732029
+        ]
+      },
+      "id": "way/452996032"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453001907",
+        "addr:street": "فرج الله سعادتی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان کودکان بهرامی",
+        "name:en": "Bahrami ‌ Children Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4674238,
+          35.7105261
+        ]
+      },
+      "id": "way/453001907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453010602",
+        "addr:city": "تهران",
+        "addr:street": "حسن عضدی",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان آبان",
+        "name:en": "Aban Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4124949,
+          35.7116051
+        ]
+      },
+      "id": "way/453010602"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453011132",
+        "amenity": "hospital",
+        "check_date": "2024-05-09",
+        "email": "info@asiahospital.ir",
+        "healthcare": "hospital",
+        "name": "بیمارستان آسیا",
+        "name:en": "Asia Hospital",
+        "phone": "+98 21 88733571",
+        "website": "https://asiahospital.ir/fa/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4183253,
+          35.7296169
+        ]
+      },
+      "id": "way/453011132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453011274",
+        "addr:street": "وصال شیرازی",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان البرز",
+        "name:en": "Alborz Hospital",
+        "website": "https://alborzhospital.ir/",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4000556,
+          35.7026234
+        ]
+      },
+      "id": "way/453011274"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453011886",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان تهران",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.41955,
+          35.7177712
+        ]
+      },
+      "id": "way/453011886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453012909",
+        "amenity": "hospital",
+        "check_date": "2025-01-25",
+        "name": "بیمارستان توس",
+        "name:en": "Tus Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4147057,
+          35.7245625
+        ]
+      },
+      "id": "way/453012909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453015051",
+        "addr:street": "جماران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان قلب جماران",
+        "name:en": "Jamaran Heart Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.458265,
+          35.8174174
+        ]
+      },
+      "id": "way/453015051"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453015307",
+        "addr:city": "تهران",
+        "addr:street": "الوند",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "height": "30",
+        "name": "بیمارستان کسری",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4153309,
+          35.7392406
+        ]
+      },
+      "id": "way/453015307"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453015606",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان کودکان تهران",
+        "name:en": "Tehran Pediatrics Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4072202,
+          35.7062622
+        ]
+      },
+      "id": "way/453015606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453016349",
+        "addr:street": "دکتر محمد قریب",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مرکز طبی کودکان",
+        "name:en": "Children Hospital",
+        "wikidata": "Q5959717",
+        "wikipedia": "fa:مرکز طبی کودکان",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3824257,
+          35.7061723
+        ]
+      },
+      "id": "way/453016349"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453016695",
+        "addr:street": "زرتشت غربی",
+        "amenity": "hospital",
+        "contact:instagram": "https://www.instagram.com/mehr_hospital_tehran/?hl=en",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "hospital",
+        "name": "بیمارستان مهر",
+        "name:en": "Mehr Hospital",
+        "phone": "+98 21 8898 2000",
+        "website": "https://mehrhospitaltehran.com/fa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4025117,
+          35.715816
+        ]
+      },
+      "id": "way/453016695"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453017019",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مهراد",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4261371,
+          35.7266255
+        ]
+      },
+      "id": "way/453017019"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453018344",
+        "amenity": "hospital",
+        "check_date": "2025-01-13",
+        "healthcare": "hospital",
+        "name": "بیمارستان تهران کلینیک",
+        "name:en": "Tehran Clinic Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4181365,
+          35.7258424
+        ]
+      },
+      "id": "way/453018344"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453503323",
+        "addr:street": "آذربایجان",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "5",
+        "healthcare": "hospital",
+        "name": "بیمارستان اقبال",
+        "name:en": "Eghbal Hospital",
+        "name:fa": "بیمارستان اقبال",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3758307,
+          35.6958176
+        ]
+      },
+      "id": "way/453503323"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453506982",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان مروستی",
+        "name:en": "Marvasti Hospital",
+        "website": "https://amiralam.tums.ac.ir/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4116073,
+          35.6969718
+        ]
+      },
+      "id": "way/453506982"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453508696",
+        "addr:city": "تهران",
+        "addr:street": "شیخ هادی",
+        "amenity": "hospital",
+        "check_date": "2025-03-26",
+        "healthcare": "hospital",
+        "name": "بیمارستان عیوض زاده (سورنا)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4066507,
+          35.6920484
+        ]
+      },
+      "id": "way/453508696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453508697",
+        "addr:city": "تهران",
+        "addr:street": "شیخ هادی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان باهر",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4059028,
+          35.6921045
+        ]
+      },
+      "id": "way/453508697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453512041",
+        "amenity": "hospital",
+        "building": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "name": "بیمارستان مدائن",
+        "name:en": "Mada'en Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4034647,
+          35.6991269
+        ]
+      },
+      "id": "way/453512041"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453737610",
+        "addr:street": "عبدالله رضوی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان سوم شعبان",
+        "name:en": "Sevom-e-Shaban Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4407366,
+          35.6721463
+        ]
+      },
+      "id": "way/453737610"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453738206",
+        "addr:street": "مجاهدین اسلام",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شفا یحیائیان",
+        "name:en": "Shafa Yahyaiyan Hospital",
+        "phone": "۳۳۱۲۰۰۷۶-۹",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.43783,
+          35.6917377
+        ]
+      },
+      "id": "way/453738206"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453740654",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان دکترمعیری",
+        "name:en": "Moayeri Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4364843,
+          35.6929167
+        ]
+      },
+      "id": "way/453740654"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453742374",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ولی عصر عج",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4217819,
+          35.6560705
+        ]
+      },
+      "id": "way/453742374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453748116",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان آیت‌الله اشرفی اصفهانی",
+        "name:en": "Ashrafi Esfehani Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4277525,
+          35.6683868
+        ]
+      },
+      "id": "way/453748116"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453748117",
+        "alt_name": "شهید اندرزگو",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان بازرگانان",
+        "name:en": "Bazarganan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4393316,
+          35.6749347
+        ]
+      },
+      "id": "way/453748117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453762475",
+        "addr:street": "ابن سینا",
+        "amenity": "hospital",
+        "check_date": "2026-06-14",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان طرفه",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4345765,
+          35.6959469
+        ]
+      },
+      "id": "way/453762475"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453763037",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مهدیه",
+        "name:en": "Mahdieh Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4345797,
+          35.6520819
+        ]
+      },
+      "id": "way/453763037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453765162",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "درمانگاه سبز شهر",
+        "name:en": "city Green clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4289812,
+          35.697298
+        ]
+      },
+      "id": "way/453765162"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453766524",
+        "addr:city": "شهر تهران",
+        "addr:street": "بیمارستان فجر",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان فجر",
+        "name:en": "Fajr Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.465289,
+          35.6930971
+        ]
+      },
+      "id": "way/453766524"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453888144",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مردم",
+        "name:en": "Mardom Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4571436,
+          35.6803679
+        ]
+      },
+      "id": "way/453888144"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453890007",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهدای گمنام",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.449805,
+          35.6630892
+        ]
+      },
+      "id": "way/453890007"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453890791",
+        "addr:city": "تهران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان آیت الله کاشانی",
+        "name:en": "Kashani Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.420744,
+          35.6400082
+        ]
+      },
+      "id": "way/453890791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453891546",
+        "amenity": "hospital",
+        "check_date": "2025-10-21",
+        "healthcare": "hospital",
+        "name": "بیمارستان شریعت رضوی",
+        "phone": "+98 21 6663 6801;+98 21 6663 6802;+98 21 6663 6803;+98 21 6663 6804;+98 21 6663 6805;+98 21 6663 6806;+982166368016",
+        "website": "https://shariatrazavi.tamin.ir",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3287486,
+          35.675514
+        ]
+      },
+      "id": "way/453891546"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453892363",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهدای یافت آباد",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3104451,
+          35.6438959
+        ]
+      },
+      "id": "way/453892363"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453893549",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "check_date": "2025-10-18",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;diagnostic_radiology;emergency;ophthalmology;dental_oral_maxillo_facial_surgery;stomatology;blood_check",
+        "name": "بیمارستان غیاثی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.340558,
+          35.6555678
+        ]
+      },
+      "id": "way/453893549"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453899957",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان روانپزشکی ایران /نواب صفوی",
+        "name:en": "Iran / Navab Safavi Psychiatric Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2559646,
+          35.7131867
+        ]
+      },
+      "id": "way/453899957"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453904460",
+        "addr:street": "بلوار دهکده المپیک",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ایرانیان",
+        "name:en": "Iranian Hospital",
+        "name:fa": "بیمارستان اعصاب و روان ایرانیان",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2630161,
+          35.747918
+        ]
+      },
+      "id": "way/453904460"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453911091",
+        "amenity": "hospital",
+        "check_date": "2025-02-21",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان انصاری",
+        "name:en": "Ansari Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4884622,
+          35.7210062
+        ]
+      },
+      "id": "way/453911091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453954404",
+        "addr:street": "بلوار علیرضا مژدی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ۵۰۵ ارتش",
+        "name:en": "Army 505 Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4989939,
+          35.8110349
+        ]
+      },
+      "id": "way/453954404"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/454568425",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مجتمع پزشکی حضرت فاطمه الزهرا",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4264939,
+          35.5907857
+        ]
+      },
+      "id": "way/454568425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455230834",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان فرمانیه",
+        "name:en": "Farmaniye Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4727226,
+          35.79893
+        ]
+      },
+      "id": "way/455230834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455230835",
+        "addr:city": "تهران",
+        "addr:street": "۲۲ بهمن",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان نیکان",
+        "name:en": "Nikan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4895869,
+          35.7998942
+        ]
+      },
+      "id": "way/455230835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458493256",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان کودکان مفید",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4462711,
+          35.7584451
+        ]
+      },
+      "id": "way/458493256"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459888481",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "درمانگاههای تخصصی بیمارستان لبافی نژاد",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4586122,
+          35.7680749
+        ]
+      },
+      "id": "way/459888481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/464516017",
+        "addr:city": "Tehran",
+        "addr:street": "سئول",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان آرمان",
+        "name:en": "Arman Hospital",
+        "website": "https://armanhospital.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.396418,
+          35.7711809
+        ]
+      },
+      "id": "way/464516017"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/468695127",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان دکتر سپیر",
+        "name:en": "Dr.Sepir hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4310578,
+          35.6786006
+        ]
+      },
+      "id": "way/468695127"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/473959513",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان یاس سپید",
+        "name:en": "Yas-e Sepid Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3977157,
+          35.7103949
+        ]
+      },
+      "id": "way/473959513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/477441027",
+        "alt_name": "بیمارستان فوق تخصصی مرکزی صنعت نفت تهران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شرکت نفت",
+        "website": "https://teh.piho.ir/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4131025,
+          35.6909136
+        ]
+      },
+      "id": "way/477441027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/480160264",
+        "addr:city": "تهران",
+        "addr:street": "سعدی شمالی",
+        "alt_name": "بیمارستان امیر اعلم",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان امیراعلم",
+        "name:en": "AmirA'lam Hospital",
+        "phone": "+98 21 6634 3352",
+        "website": "https://amiralam.tums.ac.ir/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4252485,
+          35.6998916
+        ]
+      },
+      "id": "way/480160264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/486186900",
+        "addr:street": "خوش",
+        "amenity": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان لولاگر",
+        "name:en": "Lolagar Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3730089,
+          35.694545
+        ]
+      },
+      "id": "way/486186900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/526450120",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان خصوصی امام زمان عج",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2533173,
+          35.5597736
+        ]
+      },
+      "id": "way/526450120"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/526483901",
+        "addr:city": "چهاردانگه",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان تأمین اجتماعی چهاردانگه",
+        "name:en": "Ta'min Ejtemae'i Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3069613,
+          35.6044909
+        ]
+      },
+      "id": "way/526483901"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/545995117",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان ابن‌سینا",
+        "name:en": "Ebnesina Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3325267,
+          35.7224055
+        ]
+      },
+      "id": "way/545995117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/562559008",
+        "addr:city": "تهران",
+        "addr:housenumber": "11",
+        "addr:postcode": "1435833111",
+        "addr:street": "molasadra",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "orthopaedics;dentistry;ophthalmology",
+        "height": "403",
+        "name": "persianpet veterinary hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4010035,
+          35.7517899
+        ]
+      },
+      "id": "way/562559008"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/576561224",
+        "addr:street": "آیت‌ الله دستغیب",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مرکز بهداشت غرب تهران",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3455941,
+          35.6875091
+        ]
+      },
+      "id": "way/576561224"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/594369879",
+        "addr:street": "بهار شمالی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان امام سجاد ناجا",
+        "name:en": "Emam Sajjade Naja Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4312786,
+          35.7118542
+        ]
+      },
+      "id": "way/594369879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/600451203",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان فرهیختگان",
+        "name:en": "Farhikhtegan Hospital",
+        "wikidata": "Q85968312",
+        "wikipedia": "fa:بیمارستان فرهیختگان",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3172223,
+          35.7792065
+        ]
+      },
+      "id": "way/600451203"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/608442210",
+        "amenity": "hospital",
+        "building": "clinic",
+        "healthcare": "hospital",
+        "height": "35",
+        "name": "بیمارستان بقیه الله الاعظم",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3952018,
+          35.755956
+        ]
+      },
+      "id": "way/608442210"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/642553401",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مهرآیین لواسان",
+        "name:en": "Mehr Ayin Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6316841,
+          35.8239039
+        ]
+      },
+      "id": "way/642553401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/656162376",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "یمارستان فوق تخصصی عدل",
+        "old_name": "بیمارستان فوق تخصصی قوه قضائیه سعادت آباد",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3785271,
+          35.7920338
+        ]
+      },
+      "id": "way/656162376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/667691029",
+        "addr:street": "میدان باغ فیض",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان سلامت فردا",
+        "name:en": "Salamat Farda Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3275612,
+          35.7436265
+        ]
+      },
+      "id": "way/667691029"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/671615919",
+        "amenity": "hospital",
+        "name": "بیمارستان جم",
+        "name:en": "Jam Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4229301,
+          35.7229214
+        ]
+      },
+      "id": "way/671615919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/673679288",
+        "Perimeter": "126.96027",
+        "addr:district": "6",
+        "addr:zone": "9",
+        "amenity": "hospital",
+        "building": "hospital",
+        "comment": "دارای قرنطینه کرونا",
+        "coronaquarantine": "yes",
+        "healthcare": "hospital",
+        "name": "بيمارستان شهرام",
+        "name:en": "Shahram Hospital",
+        "phone": "+98 21 5790 2000",
+        "website": "https://shahramhospital.ir/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4064637,
+          35.7206669
+        ]
+      },
+      "id": "way/673679288"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/674110437",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان شهدا لواسان",
+        "opening_hours": "24/7",
+        "phone": "‫‪26542626‬‬",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6382081,
+          35.8233139
+        ]
+      },
+      "id": "way/674110437"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/675635390",
+        "amenity": "hospital",
+        "fax": "02122545994",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "بیمارستان روانپزشکی صدر",
+        "phone": "+98 21 7592 6",
+        "website": "http://www.sadrhospital.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4557351,
+          35.7895838
+        ]
+      },
+      "id": "way/675635390"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/677121964",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "wikidata": "Q5772803",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4601014,
+          35.7937356
+        ]
+      },
+      "id": "way/677121964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/680553414",
+        "addr:city": "Tehran",
+        "addr:housenumber": "15",
+        "addr:street": "بهار",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان امید",
+        "name:en": "Omid Hospital",
+        "name:fa": "بیمارستان امید",
+        "phone": "+98 21 44480185",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3161358,
+          35.765581
+        ]
+      },
+      "id": "way/680553414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/680553415",
+        "addr:city": "Tehran",
+        "addr:housenumber": "17",
+        "addr:street": "بهار",
+        "amenity": "hospital",
+        "description": "بیمارستان عرفان نیایش با حضور پزشکان مجرب و بهره‌گیری از تجهیزات مدرن، آماده ارائه خدمات درمانی و مراقبتی مطابق با استانداردهای عالی بین المللی در محیطی پویا و کارآمد است.",
+        "email": "info@niayeshhospital.ir",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;psychiatry;paediatrics;dentistry;orthopaedics;intensive;gynaecology;emergency;orthodontics;cardiology;dialysis;surgery;dermatology;radiology;oncology;vaccination;internal;physiatry;neurosurgery",
+        "image": "http://niayeshhospital.ir/fa/",
+        "name": "بيمارستان عرفان نيايش",
+        "name:ar": "مستشفی عرفان نیایش",
+        "name:en": "Erfan Niyayesh Hospital",
+        "operator": "Amntz",
+        "operator:type": "business",
+        "phone": "+98 21 49796000",
+        "source": "www.niayeshhospital.ir",
+        "website": "https://niayeshhospital.ir/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3156221,
+          35.7655826
+        ]
+      },
+      "id": "way/680553415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/684014136",
+        "addr:city": "تهران",
+        "addr:street": "خیابان امام خمینی",
+        "amenity": "hospital",
+        "coronaquarantine": "yes",
+        "email": "hosp_sina@sina.tums.ac.ir",
+        "emergency": "yes",
+        "fax": "+98 21 6634 8553",
+        "healthcare": "hospital",
+        "name": "بیمارستان سینا",
+        "name:en": "Sina Hospital",
+        "name:fa": "بيمارستان سينا",
+        "phone": "+98 21 6634 8500",
+        "website": "https://sinahospital.tums.ac.ir",
+        "wikidata": "Q5943817",
+        "wikipedia": "fa:بیمارستان سینا",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4129346,
+          35.6870567
+        ]
+      },
+      "id": "way/684014136"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/708509714",
+        "addr:city": "تهران",
+        "addr:street": "امین الملک",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "درمانگاه خاندان حکیم",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3654514,
+          35.6664427
+        ]
+      },
+      "id": "way/708509714"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/750777570",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان خیریه امام علی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2633508,
+          35.6578721
+        ]
+      },
+      "id": "way/750777570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/755278079",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "height": "40",
+        "name": "بیمارستان نیکان سپید",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.594473,
+          35.7391857
+        ]
+      },
+      "id": "way/755278079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/785080798",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "درمانگاه شهدای بدر",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4418388,
+          35.6401817
+        ]
+      },
+      "id": "way/785080798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/785382286",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان اکبر آبادی",
+        "name:en": "Akbarabadi Hospital",
+        "old_name": "بیمارستان فرح",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4266222,
+          35.6682271
+        ]
+      },
+      "id": "way/785382286"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/786809078",
+        "addr:city": "تهران",
+        "addr:housenumber": "1",
+        "addr:postcode": "1416743148",
+        "addr:street": "بزرگراه همت غرب، جنب پل کن",
+        "amenity": "hospital",
+        "building:levels": "16",
+        "healthcare": "hospital",
+        "name": "بیمارستان فوق تخصصی نیکان غرب و چشم آفتاب",
+        "source": "hospital;Ophthalmology Hospital;Ophthalmology",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2703889,
+          35.7571066
+        ]
+      },
+      "id": "way/786809078"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/843769029",
+        "addr:city": "تهران",
+        "addr:street": "بلوار نلسون ماندلا",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان تندیس",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4216044,
+          35.7745191
+        ]
+      },
+      "id": "way/843769029"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/875408227",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4904808,
+          35.6458891
+        ]
+      },
+      "id": "way/875408227"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/905693853",
+        "addr:city": "تهران",
+        "addr:street": "میدان فردوسی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان دادگستری",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4173741,
+          35.7003766
+        ]
+      },
+      "id": "way/905693853"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/938476563",
+        "addr:street": "کارگر جنوبی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان فارابی",
+        "name:en": "Farabi Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3932886,
+          35.6725573
+        ]
+      },
+      "id": "way/938476563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/954125498",
+        "addr:city": "تهران",
+        "addr:postcode": "1598718311;1597933813",
+        "addr:street": "سرو",
+        "amenity": "hospital",
+        "email": "yashospital@gmail.com",
+        "emergency": "yes",
+        "fax": "88948217",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;hospital",
+        "name": "بیمارستان یاس;مجتمع بیمارستانی یاس (دانشگاه علوم پزشکی تهران)",
+        "operator": "yousefi",
+        "operator:type": "medical;government",
+        "phone": "42046",
+        "website": "https://yashospital.tums.ac.ir/",
+        "wikidata": "Q131294862",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4148931,
+          35.7180165
+        ]
+      },
+      "id": "way/954125498"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/970866703",
+        "addr:city": "تهران",
+        "addr:street": "منصور عمرانی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان کودکان حکیم",
+        "operator": "دانشگاه علوم پزشکی تهران",
+        "phone": "02167648000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3227258,
+          35.6335185
+        ]
+      },
+      "id": "way/970866703"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/993832354",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان عرفان",
+        "name:en": "Erfan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3654524,
+          35.776119
+        ]
+      },
+      "id": "way/993832354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/995522616",
+        "addr:street": "کارگر شمالی",
+        "alt_name": "مرکز قلب تهران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان قلب تهران",
+        "name:en": "Tehran Heart Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3878139,
+          35.7204594
+        ]
+      },
+      "id": "way/995522616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1017217292",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3994712,
+          35.7101572
+        ]
+      },
+      "id": "way/1017217292"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1062589022",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان ساسان",
+        "name:en": "Sasan Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4028402,
+          35.7109256
+        ]
+      },
+      "id": "way/1062589022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1087677279",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "بیمارستان محب کوثر",
+        "name:en": "Mohebbe Kowsar Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4089645,
+          35.7304479
+        ]
+      },
+      "id": "way/1087677279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1238044677",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3943216,
+          35.7553244
+        ]
+      },
+      "id": "way/1238044677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1258064862",
+        "amenity": "hospital",
+        "construction": "hospital",
+        "name": "بیمارستان در حال احداث حضرت عبدالعظیم",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4427787,
+          35.5838753
+        ]
+      },
+      "id": "way/1258064862"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1291241704",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان هوشمند مهدی",
+        "wikidata": "Q122459467",
+        "wikipedia": "fa:بیمارستان حضرت مهدی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3788959,
+          35.7092733
+        ]
+      },
+      "id": "way/1291241704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1293507356",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "درمانگاه ساختمان پزشکان",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2825933,
+          35.7122393
+        ]
+      },
+      "id": "way/1293507356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1303427173",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مرکز تصویر برداری پزشکی امید نوین",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3955548,
+          35.7562561
+        ]
+      },
+      "id": "way/1303427173"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1303427174",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "imaging;radiology",
+        "name": "مرکز تصویربرداری پزشکی امید نوین",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3955548,
+          35.7562561
+        ]
+      },
+      "id": "way/1303427174"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1303427175",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مرکز تصیربرداری پزشکی امید نوین",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3955548,
+          35.7562561
+        ]
+      },
+      "id": "way/1303427175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1307225804",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "پایگاه اورژانس",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.494054,
+          35.6971008
+        ]
+      },
+      "id": "way/1307225804"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1427666158",
+        "addr:city": "تهران",
+        "addr:housenumber": "1",
+        "addr:postcode": "پلاک ۱",
+        "addr:street": "یاسر",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "کلینیک دامپزشکی مدیک",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2510401,
+          35.7529179
+        ]
+      },
+      "id": "way/1427666158"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1552513961",
+        "amenity": "hospital",
+        "name": "بیمارستان هاشمی رفسنجانی",
+        "name:en": "Hashemi Rafsanjani Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3936956,
+          35.7897847
+        ]
+      },
+      "id": "way/1552513961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4561850500",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "ساختمان شماره ۳ بیمارستان"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4204254,
+          35.640617
+        ]
+      },
+      "id": "node/4561850500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6501557421",
+        "addr:city": "تهران",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "بیمارستان تخصصی چشم پزشکی بینا",
+        "name:ar": "بیمارستان تخصصی چشم پزشکی بینا",
+        "name:en": "Bina Eye Hospital",
+        "phone": "+98 21 2353 5",
+        "source": "map.ir",
+        "website": "https://www.binaeyehospital.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4779358,
+          35.7380742
+        ]
+      },
+      "id": "node/6501557421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6745205047",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان روانپزشکی رضایی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4674889,
+          35.8155589
+        ]
+      },
+      "id": "node/6745205047"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7927353685",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "covid19",
+        "name": "بخش کرونا"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4961203,
+          35.8154618
+        ]
+      },
+      "id": "node/7927353685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8018807330",
+        "addr:city": "Tehran",
+        "addr:housenumber": "پلاک ۲۴۱ طبقه اوا واحد ۲",
+        "addr:postcode": "۱۸۹۷۶۸۷۴۵۱",
+        "addr:street": "رحمان",
+        "amenity": "hospital",
+        "fax": "09103502553",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentist;dentistry;dental_oral_maxillo_facial_surgery;denturist;paediatric_dentistry",
+        "internet_access": "yes",
+        "name": "کلینیک دندانپزشکی مطهر",
+        "operator": "دکتر عبدالصمد مدرسی",
+        "operator:type": "private",
+        "phone": "02155825074"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3686736,
+          35.6310205
+        ]
+      },
+      "id": "node/8018807330"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8018818879",
+        "addr:city": "Tehran",
+        "addr:housenumber": "بلوار شکوفه-خیابان رحمان-نبش فیضی-پ ۲۴۱",
+        "addr:postcode": "۱۸۹۷۶۸۷۴۵۱",
+        "addr:street": "رحمان",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;internal;dentist;dermatology;surgery;clinic",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "name": "درمانگاه شبانه روزی مطهر",
+        "operator": "دکتر عبدالصمد مدرسی",
+        "operator:type": "private",
+        "phone": "۰۲۱۵۵۸۲۵۰۷۴",
+        "start_date": "۱۳۸۰-۰۱-۰۱",
+        "website": "http://www.motaharclinic.ir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3686865,
+          35.6310016
+        ]
+      },
+      "id": "node/8018818879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8248230980",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان روانپزشکی دلارام سینا"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4344209,
+          35.6363573
+        ]
+      },
+      "id": "node/8248230980"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9947177233",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "اورژانس اجتماعي تهران شميرانات"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4070116,
+          35.7632471
+        ]
+      },
+      "id": "node/9947177233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10173140174",
+        "addr:city": "تهران",
+        "addr:street": "بلوار ایران زمین",
+        "amenity": "hospital",
+        "contact:instagram": "https://www.instagram.com/dr_parvizmohammadi/",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology;جراح_و_متخصص_چشم;متخصص_چشم_پزشکی_و_فلوشیپ_قرنیه",
+        "name": "دکتر پرویز محمدی",
+        "name:en": "Dr. parviz mohammadi",
+        "phone": "+982122389913",
+        "website": "https://dr-mohammadi.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3806161,
+          35.7658532
+        ]
+      },
+      "id": "node/10173140174"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10257775598",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3994599,
+          35.7101595
+        ]
+      },
+      "id": "node/10257775598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11472239088",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "داروخانه دکتر گلابچی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4413515,
+          35.7585022
+        ]
+      },
+      "id": "node/11472239088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11508546845",
+        "addr:city": "تهران",
+        "addr:housenumber": "16",
+        "addr:street": "پردیس",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "neonatology;psychiatry;psychology;neurology",
+        "name": "کلینیک مغز و اعصاب الیسا",
+        "phone": "02188672759",
+        "website": "tehran-tms.ir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4055295,
+          35.7584955
+        ]
+      },
+      "id": "node/11508546845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11559368146",
+        "addr:city": "تهران",
+        "addr:street": "بلوار قیطریه",
+        "amenity": "hospital",
+        "contact:facebook": "https://harandiorthodontics.com/",
+        "description": "کلینیک ارتودنسی دکتر ساغر هرندی واقع در قیطریه با ارائه با کیفیت ترین خدمات ارتودنسی بر پایه مدرن ترین روش های ارتودنسی روز دنیا به فراخور نیاز های درمانی بیماران عزیز اماده ارائه خدمات درمانی میباشد.",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentist;orthodontics",
+        "image": "https://harandiorthodontics.com/wp-content/uploads/2023/07/NKO_2626-2048x1367.jpg",
+        "name": "کلینیک ارتودنسی دکتر ساغر هرندی",
+        "operator": "دکتر ساغر هرندی",
+        "operator:type": "کلینیک_ارتودنسی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4526377,
+          35.792743
+        ]
+      },
+      "id": "node/11559368146"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11843642518",
+        "addr:city": "tehran",
+        "addr:housenumber": "24",
+        "addr:street": "noruzpur",
+        "amenity": "hospital",
+        "contact:facebook": "facebook.com/barishclinic",
+        "description": "مرکز تخصصی پروتز \nارزیابی اسکلتی \nمشکلات فوت و اسکن پا",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "orthopaedics;prosthetics;orthotics;foot_scan;spinalcord_corrective",
+        "name": "ارتوپدی فنی باریش",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3240929,
+          35.7723579
+        ]
+      },
+      "id": "node/11843642518"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12065797509",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "اورژانس بیمارستان میلاد"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3802188,
+          35.745083
+        ]
+      },
+      "id": "node/12065797509"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12071196095",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مرکز تصویربرداری امید نوین"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3955302,
+          35.7562819
+        ]
+      },
+      "id": "node/12071196095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12147534129",
+        "addr:city": "شهر ری",
+        "addr:housenumber": "425",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "بیمارستان نور",
+        "name:en": "Noor Eye Clinic",
+        "website": "https://rey.noorvision.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4386695,
+          35.6103699
+        ]
+      },
+      "id": "node/12147534129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12158045495",
+        "addr:city": "تهران",
+        "addr:street": "بلوار مرزداران",
+        "amenity": "hospital",
+        "board_type": "interventional heart",
+        "healthcare": "hospital",
+        "healthcare:speciality": "clinic;community",
+        "name": "مطب دکتر ایوب صالحی",
+        "operator": "دکتر ایوب صالحی",
+        "operator:type": "health",
+        "type": "اینترونشن قلب"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3419725,
+          35.735506
+        ]
+      },
+      "id": "node/12158045495"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12288617197",
+        "addr:city": "تهران",
+        "addr:street": "خیابان امام خمینی",
+        "amenity": "hospital",
+        "coronaquarantine": "yes",
+        "email": "hosp_sina@sina.tums.ac.ir",
+        "emergency": "yes",
+        "fax": "+98 21 6634 8553",
+        "healthcare": "hospital",
+        "name": "بیمارستان سینا",
+        "name:en": "Sina Hospital",
+        "name:fa": "بيمارستان سينا",
+        "phone": "+98 21 6634 8500",
+        "website": "https://sinahospital.tums.ac.ir",
+        "wikidata": "Q5943817",
+        "wikipedia": "fa:بیمارستان سینا"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4119795,
+          35.6863276
+        ]
+      },
+      "id": "node/12288617197"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12385690426",
+        "addr:city": "Tehran",
+        "addr:housenumber": "29",
+        "addr:street": "محمودیه",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "دکتر نیکا مجاهد یزدی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4121023,
+          35.796707
+        ]
+      },
+      "id": "node/12385690426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12577822806",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مطب دکتر سیامک فائز",
+        "operator": "Siamak Faez",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4231328,
+          35.7231339
+        ]
+      },
+      "id": "node/12577822806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12577834096",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4234543,
+          35.7228031
+        ]
+      },
+      "id": "node/12577834096"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12615822608",
+        "addr:city": "Tehran",
+        "addr:housenumber": "1",
+        "addr:postcode": "1653893819",
+        "addr:street": "علی دوستی ۱۹۰",
+        "amenity": "hospital",
+        "description": "\"Where Better Hearing Begins – Trust the Experts!\"\nTuran hearing aid center",
+        "ele": "1",
+        "healthcare": "hospital",
+        "healthcare:speciality": "audiology;hearing_aid;سمعک;تست_شنوایی;کلینیک_شنوایی_توران_سمعک;توران_سمعک;شنوایی",
+        "name": "Turan Hearing Aid Center",
+        "operator": "Tahere Gomar",
+        "operator:type": "private",
+        "phone": "00989017407345",
+        "website": "https://www.turansamak.com",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5326919,
+          35.7417034
+        ]
+      },
+      "id": "node/12615822608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12730752425",
+        "addr:city": "تهران",
+        "addr:housenumber": "پلاک ۱۷- واحد ۵",
+        "addr:street": "تهران، جردن - پارک ملت، نلسون ماندلا (جردن)، گلشهر",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dentist",
+        "name": "کلینیک دندان پزشکی هما"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4229305,
+          35.7761624
+        ]
+      },
+      "id": "node/12730752425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12888709410",
+        "addr:street": "محسن مشکی",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics",
+        "level": "3",
+        "name": "مرکز تخصصی اکوکاردیوگرافی قلب جنین و کودک",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "operator": "فوق تخصص قلب اطفال",
+        "operator:type": "پزشک",
+        "phone": "09925766358"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4375592,
+          35.6974337
+        ]
+      },
+      "id": "node/12888709410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13013019070",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "بیمارستان فوق‌تخصصی چشم آفتاب",
+        "official_name": "Aftab Super-Specialty Ophthalmology Hospital",
+        "phone": "0211421",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2696629,
+          35.7573581
+        ]
+      },
+      "id": "node/13013019070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13016745830",
+        "addr:city": "تهران",
+        "addr:street": "فیاضی",
+        "alt_name": "Fereshteh Physiotherapy Clinic",
+        "amenity": "hospital",
+        "description": "کلینیک فیزیوتراپی فرشته واقع در خیابان فیاضی (فرشته)\nبروز ترین تجهیزات فیزیوتراپی و متد های درمانی",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "image": "https://fereshteclinic.com/wp-content/uploads/2023/11/fereshteh-logo-1264.webp",
+        "mobile": "+989337512647",
+        "name": "کلینیک فیزیوتراپی فرشته",
+        "opening_hours": "09:00-14:00",
+        "phone": "+982122011125",
+        "website": "https://fereshtephysioclinic.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4174712,
+          35.7923509
+        ]
+      },
+      "id": "node/13016745830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13051525658",
+        "addr:city": "تهران",
+        "addr:housenumber": "17",
+        "addr:postcode": "1938739456",
+        "addr:street": "احمدی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;buccal_fat_removal;جراحی_بوکال_فت",
+        "mobile": "+98 935 139 5486",
+        "name": "دکتر علی دادرس",
+        "operator": "کلینیک جراحی بوکال",
+        "operator:type": "private",
+        "website": "https://www.drdadrasali.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4422974,
+          35.7957769
+        ]
+      },
+      "id": "node/13051525658"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13051525659",
+        "addr:city": "تهران",
+        "addr:housenumber": "17",
+        "addr:postcode": "1938739456",
+        "addr:street": "احمدی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;بوکال_فت;جراح_بوکال_فت;مرکز_جراحی_بوکال_فت",
+        "mobile": "09351395486",
+        "name": "دکتر علی دادرس",
+        "operator": "دکتر علی دادرس",
+        "operator:type": "private",
+        "website": "https://www.drdadrasali.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4421908,
+          35.7957976
+        ]
+      },
+      "id": "node/13051525659"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13157919940",
+        "addr:city": "تهران",
+        "addr:housenumber": "104",
+        "addr:street": "مقدس اردبیلی",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "healthcare:speciality": "physiotherapy",
+        "name": "فیزیوتراپی زعفرانیه",
+        "name:en": "Zaferanie Physiotherapy",
+        "website": "https://zaferaniephysioclinic.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4138193,
+          35.7986371
+        ]
+      },
+      "id": "node/13157919940"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13531678601",
+        "amenity": "hospital",
+        "internet_access": "wlan",
+        "name": "بیمارستان محک ،کودکان سرطانی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5044509,
+          35.8113149
+        ]
+      },
+      "id": "node/13531678601"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13564920101",
+        "addr:street": "داوود عجب گل",
+        "amenity": "hospital",
+        "name": "درمانگاه تامین اجتماعی شهیدنیکپور",
+        "opening_hours": "Sa-Th 07:30-17:00",
+        "phone": "02133731238"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4462252,
+          35.6673003
+        ]
+      },
+      "id": "node/13564920101"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13589737914",
+        "addr:city": "تهران",
+        "addr:housenumber": "4",
+        "addr:postcode": "1834795419",
+        "addr:street": "فلکه اول خزانه خیابان فراهانی",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;dentistry;dental_oral_maxillo_facial_surgery",
+        "mobile": "+989023671099",
+        "name": "دندانپزشکی زهره(شعبه خزانه)",
+        "opening_hours": "08:00-22:00",
+        "phone": "02155183000",
+        "website": "https://zohre-dental.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4209797,
+          35.6430185
+        ]
+      },
+      "id": "node/13589737914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13597422415",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "بیمارستان مادران"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4337373,
+          35.7300893
+        ]
+      },
+      "id": "node/13597422415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13916802181",
+        "addr:city": "شهر تهران",
+        "addr:housenumber": "3",
+        "addr:postcode": "1958973814",
+        "addr:street": "کوهستان سوم شرقی",
+        "amenity": "hospital",
+        "description": "کلینیک نوین همسا با بیش از ده سال سابقه کار، یکی از مطمئن ترین و مجهزترین کلینیک های کاشت مو ، ابرو و خدمات زیبایی در شمال تهران می باشد. کلیه تیم های کاشت مو در این مرکز با سابقه بالا و درخشان بوده  و این مرکز دارای مجوز وزارت بهداشت می باشد",
+        "healthcare": "hospital",
+        "healthcare:speciality": "beauty_services;hair_transplant;eyebrow_transplantation;خدمات_زیبایی;کاشت_مو;کاشت_ابرو",
+        "mobile": "09125203549",
+        "name": "کلینیک تخصصی پوست ومو نوین همسا",
+        "opening_hours": "08:00-19:00",
+        "website": "https://clinicarghavan.com/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4758076,
+          35.7904554
+        ]
+      },
+      "id": "node/13916802181"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13973940717",
+        "addr:city": "شهر تهران",
+        "addr:street": "کنارگذر لشکری",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dental_oral_maxillo_facial_surgery;dentistry",
+        "name": "مجتمع دندانپزشکان بامداد مهر"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3269311,
+          35.6998563
+        ]
+      },
+      "id": "node/13973940717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14109886845",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "مانافجر | مرکز خدمات پزشکی",
+        "phone": "+982188210020"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4027631,
+          35.7770287
+        ]
+      },
+      "id": "node/14109886845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14135099583",
+        "addr:city": "تهران",
+        "addr:housenumber": "130",
+        "addr:postcode": "1938736970",
+        "addr:street": "بلوار شهید اندرزگو",
+        "amenity": "hospital",
+        "contact:instagram": "https://www.instagram.com/dr.am.plastiic/",
+        "healthcare": "hospital",
+        "healthcare:speciality": "plastic_surgery",
+        "name": "مطب دکتر علی موسوی",
+        "name:en": "Dr. Ali Mousavi clinic",
+        "opening_hours": "Sunday 12:00-18:00, Tuesday 10:30-14:00",
+        "operator": "دکتر علی موسوی",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4444567,
+          35.7963514
+        ]
+      },
+      "id": "node/14135099583"
+    }
+  ]
+}

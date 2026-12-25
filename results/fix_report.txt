@@ -1,0 +1,108 @@
+FIX REPORT
+============================================================
+
+File: Boundary.geojson
+  Final count: 2
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 156 -> 26
+
+File: Point-Districts.geojson
+  Final count: 22
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 14 -> 4
+
+File: Polygon-Disticts.geojson
+  Final count: 22
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 14 -> 11
+
+File: Grean space.geojson
+  Final count: 2632
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 1803
+  Columns: 61 -> 43
+
+File: Farmacy.geojson
+  Final count: 1229
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 74 -> 68
+
+File: Fire-station.geojson
+  Final count: 114
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 18 -> 16
+
+File: Hospitals.geojson
+  Final count: 202
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 2
+  Columns: 62 -> 53
+
+File: Police.geojson
+  Final count: 259
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 36 -> 31
+
+File: Metro.geojson
+  Final count: 122
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 53 -> 36
+
+File: Park.geojson
+  Final count: 20
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 6 -> 6
+
+File: tehran_roads.geojson
+  Final count: 119888
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 11 -> 11
+
+File: Point-Schools.geojson
+  Final count: 738
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 5 -> 5
+
+File: Polygon-Schools.geojson
+  Final count: 1370
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 5 -> 5
+
+File: Point-Universities.geojson
+  Final count: 81
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 0
+  Columns: 6 -> 6
+
+File: Polygon-Universities.geojson
+  Final count: 133
+  CRS: 4326 -> 32639
+  Invalid fixed: 0
+  Duplicates removed: 1
+  Columns: 6 -> 6
+

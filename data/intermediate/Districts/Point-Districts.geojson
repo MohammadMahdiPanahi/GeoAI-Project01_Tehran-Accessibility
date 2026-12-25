@@ -1,0 +1,29 @@
+{
+"type": "FeatureCollection",
+"name": "Point-Districts",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32639" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "node/4516472058", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 539157.513879049220122, 3962698.40340980887413 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472055", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 547410.813366209156811, 3957554.921931315679103 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472057", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 532628.273609146708623, 3957568.427411455661058 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472056", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 538690.588680245098658, 3958604.838158393744379 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472039", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 539508.223150439211167, 3940051.028984460514039 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472044", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 542596.097041080822237, 3944042.198301425203681 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472045", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 543560.892004856723361, 3948347.95443127816543 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472046", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 543684.72718838811852, 3951595.791845330502838 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472051", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 543883.813421786297113, 3953730.03683351771906 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472052", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 540143.554434462101199, 3952907.589283720124513 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472053", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 536447.595591587363742, 3953657.747607905883342 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472040", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 533327.844333841348998, 3943417.458718175534159 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472043", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 537080.881065515335649, 3944196.006346759852022 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472048", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 535668.228923332411796, 3948841.27550818445161 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472047", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 538915.27311932912562, 3948527.453915466088802 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472049", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 533145.478988452465273, 3949269.564087725710124 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472042", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 532721.668418536894023, 3946252.018646916374564 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472041", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 526878.917707631713711, 3946418.075700254179537 ] } },
+{ "type": "Feature", "properties": { "id": "node/5351384822", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 517362.767846647941042, 3952834.10562600614503 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472037", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 520623.05769454233814, 3956483.175400436855853 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472054", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 527284.521582266432233, 3957316.452031445223838 ] } },
+{ "type": "Feature", "properties": { "id": "node/4516472050", "name": null, "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 528626.805793580715545, 3950157.148789728991687 ] } }
+]
+}
